@@ -1,0 +1,2 @@
+# bflat: keep the embedded resource byte-identical across Windows and Linux builds
+Strings.resx text eol=lf

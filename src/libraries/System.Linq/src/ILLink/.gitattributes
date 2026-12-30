@@ -1,0 +1,2 @@
+# bflat: keep the embedded resource byte-identical across Windows and Linux builds
+ILLink.Descriptors.xml text eol=lf
