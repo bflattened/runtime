@@ -429,8 +429,8 @@ extern "C" void* __cdecl memcpy(void *Dest, const void *Source, size_t Size)
 #pragma function(memcmp)
 extern "C" int __cdecl memcmp(const void *A, const void *B, size_t Count)
 {
-    register const unsigned char *s1 = (const unsigned char*)A;
-    register const unsigned char *s2 = (const unsigned char*)B;
+    const unsigned char *s1 = (const unsigned char*)A;
+    const unsigned char *s2 = (const unsigned char*)B;
     
     while (Count-- > 0)
     {

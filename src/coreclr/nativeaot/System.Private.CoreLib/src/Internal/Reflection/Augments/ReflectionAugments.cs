@@ -21,6 +21,7 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Diagnostics.CodeAnalysis;
 using System.Globalization;
+using System.Numerics;
 using System.Reflection;
 using System.Reflection.Runtime.Assemblies;
 using System.Reflection.Runtime.BindingFlagSupport;
@@ -482,27 +483,58 @@ namespace Internal.Reflection.Augments
             return RuntimeAssemblyInfo.GetLoadedAssemblies();
         }
 
-        public static EnumInfo GetEnumInfo(Type type, Func<Type, string[], object[], bool, EnumInfo> create)
+        internal static unsafe EnumInfo CreateAndCacheEnumInfo(RuntimeTypeInfo runtimeTypeInfo)
         {
-            if (RuntimeType.IsReflectionDisabled)
-                return create(RuntimeAugments.GetEnumUnderlyingType(type.TypeHandle), Array.Empty<string>(), Array.Empty<object>(), false);
+            Debug.Assert(runtimeTypeInfo.IsActualEnum);
 
-            RuntimeTypeInfo runtimeType = type.ToRuntimeTypeInfo();
+            EnumInfo enumInfo;
+            if (runtimeTypeInfo.IsConstructedGenericType)
+            {
+                // Constructed generic instantiations may be missing MethodTable that we need to get
+                // the underlying type. Delegate them to generic type definitions that have it.
+                enumInfo = Enum.GetEnumInfo((RuntimeType)runtimeTypeInfo.GetGenericTypeDefinition());
+            }
+            else
+            {
+                runtimeTypeInfo.GetEnumValuesAndNames(out string[] unsortedNames, out object[] unsortedValues, out bool isFlags);
 
-            var info = runtimeType.GenericCache as EnumInfo;
-            if (info != null)
-                return info;
+                // Sort by unsigned storage type to match Enum ordering semantics.
+                // Call into IntrospectiveSort directly to avoid the Comparer<T>.Default codepath.
+                // That codepath would bring functionality to compare everything that was ever allocated in the program.
+                ArraySortHelper<object, string>.IntrospectiveSort(unsortedValues, unsortedNames, EnumUnderlyingTypeComparer.Instance);
 
-            ReflectionCoreExecution.ExecutionEnvironment.GetEnumInfo(runtimeType.TypeHandle, out string[] unsortedNames, out object[] unsortedValues, out bool isFlags);
+                // Generic enums are guaranteed to have generic type definition MethodTable,
+                // so we can get the underlying type directly from it.
+                MethodTable* methodTable = runtimeTypeInfo.TypeHandle.ToMethodTable();
+                Debug.Assert(methodTable->IsEnum);
+                enumInfo = CreateEnumInfo(methodTable->ElementType, unsortedNames, unsortedValues, isFlags);
+            }
 
-            // Call into IntrospectiveSort directly to avoid the Comparer<T>.Default codepath.
-            // That codepath would bring functionality to compare everything that was ever allocated in the program.
-            ArraySortHelper<object, string>.IntrospectiveSort(unsortedValues, unsortedNames, EnumUnderlyingTypeComparer.Instance);
+            runtimeTypeInfo.GenericCache = enumInfo;
+            return enumInfo;
+        }
 
-            info = create(RuntimeAugments.GetEnumUnderlyingType(type.TypeHandle), unsortedNames, unsortedValues, isFlags);
+        internal static EnumInfo CreateEnumInfo(EETypeElementType elementType, string[] names, object[] values, bool isFlags)
+            => elementType switch
+            {
+                EETypeElementType.SByte => CreateEnumInfoTyped<byte>(typeof(sbyte), names, values, isFlags),
+                EETypeElementType.Byte => CreateEnumInfoTyped<byte>(typeof(byte), names, values, isFlags),
+                EETypeElementType.Int16 => CreateEnumInfoTyped<ushort>(typeof(short), names, values, isFlags),
+                EETypeElementType.UInt16 => CreateEnumInfoTyped<ushort>(typeof(ushort), names, values, isFlags),
+                EETypeElementType.Int32 => CreateEnumInfoTyped<uint>(typeof(int), names, values, isFlags),
+                EETypeElementType.UInt32 => CreateEnumInfoTyped<uint>(typeof(uint), names, values, isFlags),
+                EETypeElementType.Int64 => CreateEnumInfoTyped<ulong>(typeof(long), names, values, isFlags),
+                EETypeElementType.UInt64 => CreateEnumInfoTyped<ulong>(typeof(ulong), names, values, isFlags),
+                _ => throw new NotSupportedException()
+            };
 
-            runtimeType.GenericCache = info;
-            return info;
+        private static EnumInfo<TStorage> CreateEnumInfoTyped<TStorage>(Type underlyingType, string[] names, object[] valuesAsObject, bool isFlags)
+            where TStorage : struct, INumber<TStorage>
+        {
+            var values = new TStorage[valuesAsObject.Length];
+            for (int i = 0; i < valuesAsObject.Length; i++)
+                values[i] = (TStorage)valuesAsObject[i];
+            return new EnumInfo<TStorage>(underlyingType, values, names, isFlags);
         }
 
         private sealed class EnumUnderlyingTypeComparer : IComparer<object>

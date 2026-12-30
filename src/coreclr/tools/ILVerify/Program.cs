@@ -18,7 +18,7 @@ namespace ILVerify
 {
     internal sealed class Program : IResolver
     {
-        private readonly Dictionary<string, PEReader> _resolverCache = new();
+        private readonly Dictionary<string, PEReader> _resolverCache = new(StringComparer.OrdinalIgnoreCase);
         private readonly ILVerifyRootCommand _command;
         private readonly Dictionary<string, string> _inputFilePaths; // map of simple name to file path
         private readonly Dictionary<string, string> _referenceFilePaths; // map of simple name to file path
@@ -156,7 +156,7 @@ namespace ILVerify
             Write(fullClassName);
 
             Write("::");
-            var method = (EcmaMethod)module.GetMethod(result.Method);
+            var method = module.GetMethod(result.Method);
             PrintMethod(method);
             Write("]");
 
@@ -194,7 +194,7 @@ namespace ILVerify
 
         private static void PrintMethod(EcmaMethod method)
         {
-            Write(method.Name);
+            Write(method.GetName());
             Write("(");
             try
             {
