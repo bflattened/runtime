@@ -1,0 +1,7 @@
+<linker>
+  <assembly fullname="System.Private.StackTraceMetadata">
+    <type fullname="Internal.StackTraceMetadata.StackTraceMetadata" feature="System.Reflection.IsReflectionExecutionAvailable" featurevalue="false">
+      <method signature="System.Boolean IsReflectionExecutionAvailable()" body="stub" value="false" />
+    </type>
+  </assembly>
+</linker>

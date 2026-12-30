@@ -26,6 +26,14 @@ namespace Internal.Reflection.Core.Execution
             s_executionEnvironment = executionEnvironment;
         }
 
+        public static void InitializeDisabledReflection(Func<RuntimeTypeHandle, Assembly> getAssemblyForHandle)
+        {
+            Debug.Assert(DisabledReflectionAssemblyFactory == null);
+            DisabledReflectionAssemblyFactory = getAssemblyForHandle;
+        }
+
+        internal static Func<RuntimeTypeHandle, Assembly> DisabledReflectionAssemblyFactory { get; private set; }
+
         internal static ExecutionEnvironment ExecutionEnvironment
         {
             get
