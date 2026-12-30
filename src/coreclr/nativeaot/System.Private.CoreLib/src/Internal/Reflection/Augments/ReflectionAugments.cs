@@ -95,6 +95,9 @@ namespace Internal.Reflection.Augments
 
         public static Assembly Load(AssemblyName assemblyRef, bool throwOnFileNotFound)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                throw new NotSupportedException(SR.Reflection_Disabled);
+
             ArgumentNullException.ThrowIfNull(assemblyRef);
 
             if (throwOnFileNotFound)
@@ -112,6 +115,9 @@ namespace Internal.Reflection.Augments
         //
         public static MethodBase GetMethodFromHandle(RuntimeMethodHandle runtimeMethodHandle)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                throw new NotSupportedException(SR.Reflection_Disabled);
+
             ExecutionEnvironment executionEnvironment = ReflectionCoreExecution.ExecutionEnvironment;
             QMethodDefinition methodHandle;
             RuntimeTypeHandle declaringTypeHandle;
@@ -130,6 +136,9 @@ namespace Internal.Reflection.Augments
         //
         public static MethodBase GetMethodFromHandle(RuntimeMethodHandle runtimeMethodHandle, RuntimeTypeHandle declaringTypeHandle)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                throw new NotSupportedException(SR.Reflection_Disabled);
+
             ExecutionEnvironment executionEnvironment = ReflectionCoreExecution.ExecutionEnvironment;
             QMethodDefinition methodHandle;
             RuntimeTypeHandle[] genericMethodTypeArgumentHandles;
@@ -157,6 +166,9 @@ namespace Internal.Reflection.Augments
         //
         public static FieldInfo GetFieldFromHandle(RuntimeFieldHandle runtimeFieldHandle)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                throw new NotSupportedException(SR.Reflection_Disabled);
+
             ExecutionEnvironment executionEnvironment = ReflectionCoreExecution.ExecutionEnvironment;
             FieldHandle fieldHandle;
             RuntimeTypeHandle declaringTypeHandle;
@@ -174,6 +186,9 @@ namespace Internal.Reflection.Augments
         //
         public static FieldInfo GetFieldFromHandle(RuntimeFieldHandle runtimeFieldHandle, RuntimeTypeHandle declaringTypeHandle)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                throw new NotSupportedException(SR.Reflection_Disabled);
+
             ExecutionEnvironment executionEnvironment = ReflectionCoreExecution.ExecutionEnvironment;
             FieldHandle fieldHandle;
             if (!executionEnvironment.TryGetFieldFromHandleAndType(runtimeFieldHandle, declaringTypeHandle, out fieldHandle))
@@ -194,16 +209,25 @@ namespace Internal.Reflection.Augments
 
         public static EventInfo GetImplicitlyOverriddenBaseClassEvent(EventInfo e)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                throw new NotSupportedException(SR.Reflection_Disabled);
+
             return e.GetImplicitlyOverriddenBaseClassMember(EventPolicies.Instance);
         }
 
         public static MethodInfo GetImplicitlyOverriddenBaseClassMethod(MethodInfo m)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                throw new NotSupportedException(SR.Reflection_Disabled);
+
             return m.GetImplicitlyOverriddenBaseClassMember(MethodPolicies.Instance);
         }
 
         public static PropertyInfo GetImplicitlyOverriddenBaseClassProperty(PropertyInfo p)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                throw new NotSupportedException(SR.Reflection_Disabled);
+
             return p.GetImplicitlyOverriddenBaseClassMember(PropertyPolicies.Instance);
         }
 
@@ -223,6 +247,9 @@ namespace Internal.Reflection.Augments
             [DynamicallyAccessedMembers(DynamicallyAccessedMemberTypes.PublicConstructors | DynamicallyAccessedMemberTypes.NonPublicConstructors)]
             Type type, bool nonPublic)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                throw new NotSupportedException(SR.Reflection_Disabled);
+
             return ActivatorImplementation.CreateInstance(type, nonPublic);
         }
 
@@ -232,6 +259,9 @@ namespace Internal.Reflection.Augments
             [DynamicallyAccessedMembers(DynamicallyAccessedMemberTypes.PublicConstructors | DynamicallyAccessedMemberTypes.NonPublicConstructors)]
             Type type, BindingFlags bindingAttr, Binder? binder, object?[]? args, CultureInfo? culture, object?[]? activationAttributes)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                throw new NotSupportedException(SR.Reflection_Disabled);
+
             return ActivatorImplementation.CreateInstance(type, bindingAttr, binder, args, culture, activationAttributes);
         }
 
@@ -256,6 +286,9 @@ namespace Internal.Reflection.Augments
 
         private static Delegate CreateDelegateWorker(Type type, object firstArgument, MethodInfo method, bool throwOnBindFailure, bool allowClosed)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                throw new NotSupportedException(SR.Reflection_Disabled);
+
             ArgumentNullException.ThrowIfNull(type);
             ArgumentNullException.ThrowIfNull(method);
 
@@ -284,6 +317,9 @@ namespace Internal.Reflection.Augments
         [RequiresUnreferencedCode("The target method might be removed")]
         public static Delegate CreateDelegate(Type type, object target, string method, bool ignoreCase, bool throwOnBindFailure)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                throw new NotSupportedException(SR.Reflection_Disabled);
+
             ArgumentNullException.ThrowIfNull(type);
             ArgumentNullException.ThrowIfNull(target);
             ArgumentNullException.ThrowIfNull(method);
@@ -309,6 +345,9 @@ namespace Internal.Reflection.Augments
         // V1 api: Creates open delegates to static methods only, relaxed signature checking disallowed.
         public static Delegate CreateDelegate(Type type, [DynamicallyAccessedMembers(DynamicallyAccessedMemberTypes.AllMethods)] Type target, string method, bool ignoreCase, bool throwOnBindFailure)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                throw new NotSupportedException(SR.Reflection_Disabled);
+
             ArgumentNullException.ThrowIfNull(type);
             ArgumentNullException.ThrowIfNull(target);
             if (target.ContainsGenericParameters)
@@ -382,6 +421,9 @@ namespace Internal.Reflection.Augments
 
         public static IntPtr GetFunctionPointer(RuntimeMethodHandle runtimeMethodHandle, RuntimeTypeHandle declaringTypeHandle)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                throw new NotSupportedException(SR.Reflection_Disabled);
+
             MethodBase method = GetMethodFromHandle(runtimeMethodHandle, declaringTypeHandle);
 
             switch (method)
@@ -398,6 +440,9 @@ namespace Internal.Reflection.Augments
 
         public static void MakeTypedReference(object target, FieldInfo[] flds, out Type type, out int offset)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                throw new NotSupportedException(SR.Reflection_Disabled);
+
             ArgumentNullException.ThrowIfNull(target);
             ArgumentNullException.ThrowIfNull(flds);
             if (flds.Length == 0)
@@ -429,10 +474,19 @@ namespace Internal.Reflection.Augments
             type = targetType;
         }
 
-        public static Assembly[] GetLoadedAssemblies() => RuntimeAssemblyInfo.GetLoadedAssemblies();
+        public static Assembly[] GetLoadedAssemblies()
+        {
+            if (RuntimeType.IsReflectionDisabled)
+                throw new NotSupportedException(SR.Reflection_Disabled);
+
+            return RuntimeAssemblyInfo.GetLoadedAssemblies();
+        }
 
         public static EnumInfo GetEnumInfo(Type type, Func<Type, string[], object[], bool, EnumInfo> create)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                return create(RuntimeAugments.GetEnumUnderlyingType(type.TypeHandle), Array.Empty<string>(), Array.Empty<object>(), false);
+
             RuntimeTypeInfo runtimeType = type.ToRuntimeTypeInfo();
 
             var info = runtimeType.GenericCache as EnumInfo;
@@ -470,6 +524,9 @@ namespace Internal.Reflection.Augments
 
         public static DynamicInvokeInfo GetDelegateDynamicInvokeInfo(Type type)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                throw new NotSupportedException(SR.Reflection_Disabled);
+
             RuntimeTypeInfo runtimeType = type.ToRuntimeTypeInfo();
 
             DynamicInvokeInfo? info = runtimeType.GenericCache as DynamicInvokeInfo;
@@ -488,21 +545,33 @@ namespace Internal.Reflection.Augments
 
         public static MethodInfo GetDelegateMethod(Delegate del)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                throw new NotSupportedException(SR.Reflection_Disabled);
+
             return ReflectionCoreExecution.ExecutionEnvironment.GetDelegateMethod(del);
         }
 
         public static MethodBase GetMethodBaseFromStartAddressIfAvailable(IntPtr methodStartAddress)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                return null;
+
             return ReflectionCoreExecution.ExecutionEnvironment.GetMethodBaseFromStartAddressIfAvailable(methodStartAddress);
         }
 
         public static Assembly GetAssemblyForHandle(RuntimeTypeHandle typeHandle)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                return ReflectionCoreExecution.DisabledReflectionAssemblyFactory(typeHandle);
+
             return Type.GetTypeFromHandle(typeHandle).Assembly;
         }
 
         public static void RunClassConstructor(RuntimeTypeHandle typeHandle)
         {
+            if (RuntimeType.IsReflectionDisabled)
+                throw new NotSupportedException(SR.Reflection_Disabled);
+
             IntPtr pStaticClassConstructionContext = ReflectionCoreExecution.ExecutionEnvironment.GetStaticClassConstructionContext(typeHandle);
             if (pStaticClassConstructionContext != IntPtr.Zero)
             {
