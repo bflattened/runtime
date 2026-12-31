@@ -55,3 +55,6 @@ target_compile_options(libzstd_static PRIVATE $<$<COMPILE_LANG_AND_ID:C,Clang,Ap
 
 # Avoid errors caused by non-ASCII characters
 target_compile_options(libzstd_static PRIVATE $<$<COMPILE_LANG_AND_ID:C,MSVC>:/source-charset:utf-8>)
+
+# bflat: match brotli and zlib-ng; the NativeAOT runtime doesn't link the CRT's stack cookie support
+target_compile_options(libzstd_static PRIVATE $<$<COMPILE_LANG_AND_ID:C,MSVC>:/GS->)

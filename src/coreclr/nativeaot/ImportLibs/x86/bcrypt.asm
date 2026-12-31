@@ -1,0 +1,116 @@
+.386
+.model flat
+.code
+PUBLIC _BCryptAddContextFunction@20
+_BCryptAddContextFunction@20:
+PUBLIC _BCryptCloseAlgorithmProvider@8
+_BCryptCloseAlgorithmProvider@8:
+PUBLIC _BCryptConfigureContext@12
+_BCryptConfigureContext@12:
+PUBLIC _BCryptConfigureContextFunction@20
+_BCryptConfigureContextFunction@20:
+PUBLIC _BCryptCreateContext@12
+_BCryptCreateContext@12:
+PUBLIC _BCryptCreateHash@28
+_BCryptCreateHash@28:
+PUBLIC _BCryptCreateMultiHash@32
+_BCryptCreateMultiHash@32:
+PUBLIC _BCryptDecapsulate@28
+_BCryptDecapsulate@28:
+PUBLIC _BCryptDecrypt@40
+_BCryptDecrypt@40:
+PUBLIC _BCryptDeleteContext@8
+_BCryptDeleteContext@8:
+PUBLIC _BCryptDeriveKey@28
+_BCryptDeriveKey@28:
+PUBLIC _BCryptDeriveKeyCapi@20
+_BCryptDeriveKeyCapi@20:
+PUBLIC _BCryptDeriveKeyPBKDF2@40
+_BCryptDeriveKeyPBKDF2@40:
+PUBLIC _BCryptDestroyHash@4
+_BCryptDestroyHash@4:
+PUBLIC _BCryptDestroyKey@4
+_BCryptDestroyKey@4:
+PUBLIC _BCryptDestroySecret@4
+_BCryptDestroySecret@4:
+PUBLIC _BCryptDuplicateHash@20
+_BCryptDuplicateHash@20:
+PUBLIC _BCryptDuplicateKey@20
+_BCryptDuplicateKey@20:
+PUBLIC _BCryptEncapsulate@32
+_BCryptEncapsulate@32:
+PUBLIC _BCryptEncrypt@40
+_BCryptEncrypt@40:
+PUBLIC _BCryptEnumAlgorithms@16
+_BCryptEnumAlgorithms@16:
+PUBLIC _BCryptEnumContextFunctionProviders@24
+_BCryptEnumContextFunctionProviders@24:
+PUBLIC _BCryptEnumContextFunctions@20
+_BCryptEnumContextFunctions@20:
+PUBLIC _BCryptEnumContexts@12
+_BCryptEnumContexts@12:
+PUBLIC _BCryptEnumProviders@16
+_BCryptEnumProviders@16:
+PUBLIC _BCryptEnumRegisteredProviders@8
+_BCryptEnumRegisteredProviders@8:
+PUBLIC _BCryptExportKey@28
+_BCryptExportKey@28:
+PUBLIC _BCryptFinalizeKeyPair@8
+_BCryptFinalizeKeyPair@8:
+PUBLIC _BCryptFinishHash@16
+_BCryptFinishHash@16:
+PUBLIC _BCryptFreeBuffer@4
+_BCryptFreeBuffer@4:
+PUBLIC _BCryptGenRandom@16
+_BCryptGenRandom@16:
+PUBLIC _BCryptGenerateKeyPair@16
+_BCryptGenerateKeyPair@16:
+PUBLIC _BCryptGenerateSymmetricKey@28
+_BCryptGenerateSymmetricKey@28:
+PUBLIC _BCryptGetFipsAlgorithmMode@4
+_BCryptGetFipsAlgorithmMode@4:
+PUBLIC _BCryptGetProperty@24
+_BCryptGetProperty@24:
+PUBLIC _BCryptHash@28
+_BCryptHash@28:
+PUBLIC _BCryptHashData@16
+_BCryptHashData@16:
+PUBLIC _BCryptImportKey@36
+_BCryptImportKey@36:
+PUBLIC _BCryptImportKeyPair@28
+_BCryptImportKeyPair@28:
+PUBLIC _BCryptKeyDerivation@24
+_BCryptKeyDerivation@24:
+PUBLIC _BCryptOpenAlgorithmProvider@16
+_BCryptOpenAlgorithmProvider@16:
+PUBLIC _BCryptProcessMultiOperations@20
+_BCryptProcessMultiOperations@20:
+PUBLIC _BCryptQueryContextConfiguration@16
+_BCryptQueryContextConfiguration@16:
+PUBLIC _BCryptQueryContextFunctionConfiguration@24
+_BCryptQueryContextFunctionConfiguration@24:
+PUBLIC _BCryptQueryContextFunctionProperty@28
+_BCryptQueryContextFunctionProperty@28:
+PUBLIC _BCryptQueryProviderRegistration@20
+_BCryptQueryProviderRegistration@20:
+PUBLIC _BCryptRegisterConfigChangeNotify@4
+_BCryptRegisterConfigChangeNotify@4:
+PUBLIC _BCryptRemoveContextFunction@16
+_BCryptRemoveContextFunction@16:
+PUBLIC _BCryptResolveProviders@32
+_BCryptResolveProviders@32:
+PUBLIC _BCryptSecretAgreement@16
+_BCryptSecretAgreement@16:
+PUBLIC _BCryptSetAuditingInterface@4
+_BCryptSetAuditingInterface@4:
+PUBLIC _BCryptSetContextFunctionProperty@28
+_BCryptSetContextFunctionProperty@28:
+PUBLIC _BCryptSetProperty@20
+_BCryptSetProperty@20:
+PUBLIC _BCryptSignHash@32
+_BCryptSignHash@32:
+PUBLIC _BCryptUnregisterConfigChangeNotify@4
+_BCryptUnregisterConfigChangeNotify@4:
+PUBLIC _BCryptVerifySignature@28
+_BCryptVerifySignature@28:
+END

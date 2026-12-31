@@ -1,0 +1,484 @@
+.386
+.model flat
+.code
+PUBLIC _CertAddCRLContextToStore@16
+_CertAddCRLContextToStore@16:
+PUBLIC _CertAddCRLLinkToStore@16
+_CertAddCRLLinkToStore@16:
+PUBLIC _CertAddCTLContextToStore@16
+_CertAddCTLContextToStore@16:
+PUBLIC _CertAddCTLLinkToStore@16
+_CertAddCTLLinkToStore@16:
+PUBLIC _CertAddCertificateContextToStore@16
+_CertAddCertificateContextToStore@16:
+PUBLIC _CertAddCertificateLinkToStore@16
+_CertAddCertificateLinkToStore@16:
+PUBLIC _CertAddEncodedCRLToStore@24
+_CertAddEncodedCRLToStore@24:
+PUBLIC _CertAddEncodedCTLToStore@24
+_CertAddEncodedCTLToStore@24:
+PUBLIC _CertAddEncodedCertificateToStore@24
+_CertAddEncodedCertificateToStore@24:
+PUBLIC _CertAddEncodedCertificateToSystemStoreA@12
+_CertAddEncodedCertificateToSystemStoreA@12:
+PUBLIC _CertAddEncodedCertificateToSystemStoreW@12
+_CertAddEncodedCertificateToSystemStoreW@12:
+PUBLIC _CertAddEnhancedKeyUsageIdentifier@8
+_CertAddEnhancedKeyUsageIdentifier@8:
+PUBLIC _CertAddRefServerOcspResponse@4
+_CertAddRefServerOcspResponse@4:
+PUBLIC _CertAddRefServerOcspResponseContext@4
+_CertAddRefServerOcspResponseContext@4:
+PUBLIC _CertAddSerializedElementToStore@32
+_CertAddSerializedElementToStore@32:
+PUBLIC _CertAddStoreToCollection@16
+_CertAddStoreToCollection@16:
+PUBLIC _CertAlgIdToOID@4
+_CertAlgIdToOID@4:
+PUBLIC _CertCloseServerOcspResponse@8
+_CertCloseServerOcspResponse@8:
+PUBLIC _CertCloseStore@8
+_CertCloseStore@8:
+PUBLIC _CertCompareCertificate@12
+_CertCompareCertificate@12:
+PUBLIC _CertCompareCertificateName@12
+_CertCompareCertificateName@12:
+PUBLIC _CertCompareIntegerBlob@8
+_CertCompareIntegerBlob@8:
+PUBLIC _CertComparePublicKeyInfo@12
+_CertComparePublicKeyInfo@12:
+PUBLIC _CertControlStore@16
+_CertControlStore@16:
+PUBLIC _CertCreateCRLContext@12
+_CertCreateCRLContext@12:
+PUBLIC _CertCreateCTLContext@12
+_CertCreateCTLContext@12:
+PUBLIC _CertCreateCTLEntryFromCertificateContextProperties@28
+_CertCreateCTLEntryFromCertificateContextProperties@28:
+PUBLIC _CertCreateCertificateChainEngine@8
+_CertCreateCertificateChainEngine@8:
+PUBLIC _CertCreateCertificateContext@12
+_CertCreateCertificateContext@12:
+PUBLIC _CertCreateContext@24
+_CertCreateContext@24:
+PUBLIC _CertCreateSelfSignCertificate@32
+_CertCreateSelfSignCertificate@32:
+PUBLIC _CertDeleteCRLFromStore@4
+_CertDeleteCRLFromStore@4:
+PUBLIC _CertDeleteCTLFromStore@4
+_CertDeleteCTLFromStore@4:
+PUBLIC _CertDeleteCertificateFromStore@4
+_CertDeleteCertificateFromStore@4:
+PUBLIC _CertDuplicateCRLContext@4
+_CertDuplicateCRLContext@4:
+PUBLIC _CertDuplicateCTLContext@4
+_CertDuplicateCTLContext@4:
+PUBLIC _CertDuplicateCertificateChain@4
+_CertDuplicateCertificateChain@4:
+PUBLIC _CertDuplicateCertificateContext@4
+_CertDuplicateCertificateContext@4:
+PUBLIC _CertDuplicateStore@4
+_CertDuplicateStore@4:
+PUBLIC _CertEnumCRLContextProperties@8
+_CertEnumCRLContextProperties@8:
+PUBLIC _CertEnumCRLsInStore@8
+_CertEnumCRLsInStore@8:
+PUBLIC _CertEnumCTLContextProperties@8
+_CertEnumCTLContextProperties@8:
+PUBLIC _CertEnumCTLsInStore@8
+_CertEnumCTLsInStore@8:
+PUBLIC _CertEnumCertificateContextProperties@8
+_CertEnumCertificateContextProperties@8:
+PUBLIC _CertEnumCertificatesInStore@8
+_CertEnumCertificatesInStore@8:
+PUBLIC _CertEnumPhysicalStore@16
+_CertEnumPhysicalStore@16:
+PUBLIC _CertEnumSubjectInSortedCTL@16
+_CertEnumSubjectInSortedCTL@16:
+PUBLIC _CertEnumSystemStore@16
+_CertEnumSystemStore@16:
+PUBLIC _CertEnumSystemStoreLocation@12
+_CertEnumSystemStoreLocation@12:
+PUBLIC _CertFindAttribute@12
+_CertFindAttribute@12:
+PUBLIC _CertFindCRLInStore@24
+_CertFindCRLInStore@24:
+PUBLIC _CertFindCTLInStore@24
+_CertFindCTLInStore@24:
+PUBLIC _CertFindCertificateInCRL@20
+_CertFindCertificateInCRL@20:
+PUBLIC _CertFindCertificateInStore@24
+_CertFindCertificateInStore@24:
+PUBLIC _CertFindChainInStore@24
+_CertFindChainInStore@24:
+PUBLIC _CertFindExtension@12
+_CertFindExtension@12:
+PUBLIC _CertFindRDNAttr@8
+_CertFindRDNAttr@8:
+PUBLIC _CertFindSubjectInCTL@20
+_CertFindSubjectInCTL@20:
+PUBLIC _CertFindSubjectInSortedCTL@20
+_CertFindSubjectInSortedCTL@20:
+PUBLIC _CertFreeCRLContext@4
+_CertFreeCRLContext@4:
+PUBLIC _CertFreeCTLContext@4
+_CertFreeCTLContext@4:
+PUBLIC _CertFreeCertificateChain@4
+_CertFreeCertificateChain@4:
+PUBLIC _CertFreeCertificateChainEngine@4
+_CertFreeCertificateChainEngine@4:
+PUBLIC _CertFreeCertificateChainList@4
+_CertFreeCertificateChainList@4:
+PUBLIC _CertFreeCertificateContext@4
+_CertFreeCertificateContext@4:
+PUBLIC _CertFreeServerOcspResponseContext@4
+_CertFreeServerOcspResponseContext@4:
+PUBLIC _CertGetCRLContextProperty@16
+_CertGetCRLContextProperty@16:
+PUBLIC _CertGetCRLFromStore@16
+_CertGetCRLFromStore@16:
+PUBLIC _CertGetCTLContextProperty@16
+_CertGetCTLContextProperty@16:
+PUBLIC _CertGetCertificateChain@32
+_CertGetCertificateChain@32:
+PUBLIC _CertGetCertificateContextProperty@16
+_CertGetCertificateContextProperty@16:
+PUBLIC _CertGetEnhancedKeyUsage@16
+_CertGetEnhancedKeyUsage@16:
+PUBLIC _CertGetIntendedKeyUsage@16
+_CertGetIntendedKeyUsage@16:
+PUBLIC _CertGetIssuerCertificateFromStore@16
+_CertGetIssuerCertificateFromStore@16:
+PUBLIC _CertGetNameStringA@24
+_CertGetNameStringA@24:
+PUBLIC _CertGetNameStringW@24
+_CertGetNameStringW@24:
+PUBLIC _CertGetPublicKeyLength@8
+_CertGetPublicKeyLength@8:
+PUBLIC _CertGetServerOcspResponseContext@12
+_CertGetServerOcspResponseContext@12:
+PUBLIC _CertGetStoreProperty@16
+_CertGetStoreProperty@16:
+PUBLIC _CertGetSubjectCertificateFromStore@12
+_CertGetSubjectCertificateFromStore@12:
+PUBLIC _CertGetValidUsages@20
+_CertGetValidUsages@20:
+PUBLIC _CertIsRDNAttrsInCertificateName@16
+_CertIsRDNAttrsInCertificateName@16:
+PUBLIC _CertIsStrongHashToSign@12
+_CertIsStrongHashToSign@12:
+PUBLIC _CertIsValidCRLForCertificate@16
+_CertIsValidCRLForCertificate@16:
+PUBLIC _CertIsWeakHash@24
+_CertIsWeakHash@24:
+PUBLIC _CertNameToStrA@20
+_CertNameToStrA@20:
+PUBLIC _CertNameToStrW@20
+_CertNameToStrW@20:
+PUBLIC _CertOIDToAlgId@4
+_CertOIDToAlgId@4:
+PUBLIC _CertOpenServerOcspResponse@12
+_CertOpenServerOcspResponse@12:
+PUBLIC _CertOpenStore@20
+_CertOpenStore@20:
+PUBLIC _CertOpenSystemStoreA@8
+_CertOpenSystemStoreA@8:
+PUBLIC _CertOpenSystemStoreW@8
+_CertOpenSystemStoreW@8:
+PUBLIC _CertRDNValueToStrA@16
+_CertRDNValueToStrA@16:
+PUBLIC _CertRDNValueToStrW@16
+_CertRDNValueToStrW@16:
+PUBLIC _CertRegisterPhysicalStore@20
+_CertRegisterPhysicalStore@20:
+PUBLIC _CertRegisterSystemStore@16
+_CertRegisterSystemStore@16:
+PUBLIC _CertRemoveEnhancedKeyUsageIdentifier@8
+_CertRemoveEnhancedKeyUsageIdentifier@8:
+PUBLIC _CertRemoveStoreFromCollection@8
+_CertRemoveStoreFromCollection@8:
+PUBLIC _CertResyncCertificateChainEngine@4
+_CertResyncCertificateChainEngine@4:
+PUBLIC _CertRetrieveLogoOrBiometricInfo@36
+_CertRetrieveLogoOrBiometricInfo@36:
+PUBLIC _CertSaveStore@24
+_CertSaveStore@24:
+PUBLIC _CertSelectCertificateChains@32
+_CertSelectCertificateChains@32:
+PUBLIC _CertSerializeCRLStoreElement@16
+_CertSerializeCRLStoreElement@16:
+PUBLIC _CertSerializeCTLStoreElement@16
+_CertSerializeCTLStoreElement@16:
+PUBLIC _CertSerializeCertificateStoreElement@16
+_CertSerializeCertificateStoreElement@16:
+PUBLIC _CertSetCRLContextProperty@16
+_CertSetCRLContextProperty@16:
+PUBLIC _CertSetCTLContextProperty@16
+_CertSetCTLContextProperty@16:
+PUBLIC _CertSetCertificateContextPropertiesFromCTLEntry@12
+_CertSetCertificateContextPropertiesFromCTLEntry@12:
+PUBLIC _CertSetCertificateContextProperty@16
+_CertSetCertificateContextProperty@16:
+PUBLIC _CertSetEnhancedKeyUsage@8
+_CertSetEnhancedKeyUsage@8:
+PUBLIC _CertSetStoreProperty@16
+_CertSetStoreProperty@16:
+PUBLIC _CertStrToNameA@28
+_CertStrToNameA@28:
+PUBLIC _CertStrToNameW@28
+_CertStrToNameW@28:
+PUBLIC _CertUnregisterPhysicalStore@12
+_CertUnregisterPhysicalStore@12:
+PUBLIC _CertUnregisterSystemStore@8
+_CertUnregisterSystemStore@8:
+PUBLIC _CertVerifyCRLRevocation@16
+_CertVerifyCRLRevocation@16:
+PUBLIC _CertVerifyCRLTimeValidity@8
+_CertVerifyCRLTimeValidity@8:
+PUBLIC _CertVerifyCTLUsage@28
+_CertVerifyCTLUsage@28:
+PUBLIC _CertVerifyCertificateChainPolicy@16
+_CertVerifyCertificateChainPolicy@16:
+PUBLIC _CertVerifyRevocation@28
+_CertVerifyRevocation@28:
+PUBLIC _CertVerifySubjectCertificateContext@12
+_CertVerifySubjectCertificateContext@12:
+PUBLIC _CertVerifyTimeValidity@8
+_CertVerifyTimeValidity@8:
+PUBLIC _CertVerifyValidityNesting@8
+_CertVerifyValidityNesting@8:
+PUBLIC _CryptAcquireCertificatePrivateKey@24
+_CryptAcquireCertificatePrivateKey@24:
+PUBLIC _CryptBinaryToStringA@20
+_CryptBinaryToStringA@20:
+PUBLIC _CryptBinaryToStringW@20
+_CryptBinaryToStringW@20:
+PUBLIC _CryptCloseAsyncHandle@4
+_CryptCloseAsyncHandle@4:
+PUBLIC _CryptCreateAsyncHandle@8
+_CryptCreateAsyncHandle@8:
+PUBLIC _CryptCreateKeyIdentifierFromCSP@32
+_CryptCreateKeyIdentifierFromCSP@32:
+PUBLIC _CryptDecodeMessage@52
+_CryptDecodeMessage@52:
+PUBLIC _CryptDecodeObject@28
+_CryptDecodeObject@28:
+PUBLIC _CryptDecodeObjectEx@32
+_CryptDecodeObjectEx@32:
+PUBLIC _CryptDecryptAndVerifyMessageSignature@36
+_CryptDecryptAndVerifyMessageSignature@36:
+PUBLIC _CryptDecryptMessage@24
+_CryptDecryptMessage@24:
+PUBLIC _CryptEncodeObject@20
+_CryptEncodeObject@20:
+PUBLIC _CryptEncodeObjectEx@28
+_CryptEncodeObjectEx@28:
+PUBLIC _CryptEncryptMessage@28
+_CryptEncryptMessage@28:
+PUBLIC _CryptEnumKeyIdentifierProperties@28
+_CryptEnumKeyIdentifierProperties@28:
+PUBLIC _CryptEnumOIDFunction@24
+_CryptEnumOIDFunction@24:
+PUBLIC _CryptEnumOIDInfo@16
+_CryptEnumOIDInfo@16:
+PUBLIC _CryptExportPKCS8@28
+_CryptExportPKCS8@28:
+PUBLIC _CryptExportPublicKeyInfo@20
+_CryptExportPublicKeyInfo@20:
+PUBLIC _CryptExportPublicKeyInfoEx@32
+_CryptExportPublicKeyInfoEx@32:
+PUBLIC _CryptExportPublicKeyInfoFromBCryptKeyHandle@28
+_CryptExportPublicKeyInfoFromBCryptKeyHandle@28:
+PUBLIC _CryptFindCertificateKeyProvInfo@12
+_CryptFindCertificateKeyProvInfo@12:
+PUBLIC _CryptFindLocalizedName@4
+_CryptFindLocalizedName@4:
+PUBLIC _CryptFindOIDInfo@12
+_CryptFindOIDInfo@12:
+PUBLIC _CryptFormatObject@36
+_CryptFormatObject@36:
+PUBLIC _CryptFreeOIDFunctionAddress@8
+_CryptFreeOIDFunctionAddress@8:
+PUBLIC _CryptGetAsyncParam@16
+_CryptGetAsyncParam@16:
+PUBLIC _CryptGetDefaultOIDDllList@16
+_CryptGetDefaultOIDDllList@16:
+PUBLIC _CryptGetDefaultOIDFunctionAddress@24
+_CryptGetDefaultOIDFunctionAddress@24:
+PUBLIC _CryptGetKeyIdentifierProperty@28
+_CryptGetKeyIdentifierProperty@28:
+PUBLIC _CryptGetMessageCertificates@20
+_CryptGetMessageCertificates@20:
+PUBLIC _CryptGetMessageSignerCount@12
+_CryptGetMessageSignerCount@12:
+PUBLIC _CryptGetOIDFunctionAddress@24
+_CryptGetOIDFunctionAddress@24:
+PUBLIC _CryptGetOIDFunctionValue@28
+_CryptGetOIDFunctionValue@28:
+PUBLIC _CryptHashCertificate2@28
+_CryptHashCertificate2@28:
+PUBLIC _CryptHashCertificate@28
+_CryptHashCertificate@28:
+PUBLIC _CryptHashMessage@36
+_CryptHashMessage@36:
+PUBLIC _CryptHashPublicKeyInfo@28
+_CryptHashPublicKeyInfo@28:
+PUBLIC _CryptHashToBeSigned@24
+_CryptHashToBeSigned@24:
+PUBLIC _CryptImportPKCS8@36
+_CryptImportPKCS8@36:
+PUBLIC _CryptImportPublicKeyInfo@16
+_CryptImportPublicKeyInfo@16:
+PUBLIC _CryptImportPublicKeyInfoEx2@20
+_CryptImportPublicKeyInfoEx2@20:
+PUBLIC _CryptImportPublicKeyInfoEx@28
+_CryptImportPublicKeyInfoEx@28:
+PUBLIC _CryptInitOIDFunctionSet@8
+_CryptInitOIDFunctionSet@8:
+PUBLIC _CryptInstallDefaultContext@24
+_CryptInstallDefaultContext@24:
+PUBLIC _CryptInstallOIDFunctionAddress@24
+_CryptInstallOIDFunctionAddress@24:
+PUBLIC _CryptLoadSip@12
+_CryptLoadSip@12:
+PUBLIC _CryptMemAlloc@4
+_CryptMemAlloc@4:
+PUBLIC _CryptMemFree@4
+_CryptMemFree@4:
+PUBLIC _CryptMemRealloc@8
+_CryptMemRealloc@8:
+PUBLIC _CryptMsgCalculateEncodedLength@24
+_CryptMsgCalculateEncodedLength@24:
+PUBLIC _CryptMsgClose@4
+_CryptMsgClose@4:
+PUBLIC _CryptMsgControl@16
+_CryptMsgControl@16:
+PUBLIC _CryptMsgCountersign@16
+_CryptMsgCountersign@16:
+PUBLIC _CryptMsgCountersignEncoded@28
+_CryptMsgCountersignEncoded@28:
+PUBLIC _CryptMsgDuplicate@4
+_CryptMsgDuplicate@4:
+PUBLIC _CryptMsgEncodeAndSignCTL@24
+_CryptMsgEncodeAndSignCTL@24:
+PUBLIC _CryptMsgGetAndVerifySigner@24
+_CryptMsgGetAndVerifySigner@24:
+PUBLIC _CryptMsgGetParam@20
+_CryptMsgGetParam@20:
+PUBLIC _CryptMsgOpenToDecode@24
+_CryptMsgOpenToDecode@24:
+PUBLIC _CryptMsgOpenToEncode@24
+_CryptMsgOpenToEncode@24:
+PUBLIC _CryptMsgSignCTL@28
+_CryptMsgSignCTL@28:
+PUBLIC _CryptMsgUpdate@16
+_CryptMsgUpdate@16:
+PUBLIC _CryptMsgVerifyCountersignatureEncoded@28
+_CryptMsgVerifyCountersignatureEncoded@28:
+PUBLIC _CryptMsgVerifyCountersignatureEncodedEx@40
+_CryptMsgVerifyCountersignatureEncodedEx@40:
+PUBLIC _CryptProtectData@28
+_CryptProtectData@28:
+PUBLIC _CryptProtectMemory@12
+_CryptProtectMemory@12:
+PUBLIC _CryptQueryObject@44
+_CryptQueryObject@44:
+PUBLIC _CryptRegisterDefaultOIDFunction@16
+_CryptRegisterDefaultOIDFunction@16:
+PUBLIC _CryptRegisterOIDFunction@20
+_CryptRegisterOIDFunction@20:
+PUBLIC _CryptRegisterOIDInfo@8
+_CryptRegisterOIDInfo@8:
+PUBLIC _CryptRetrieveTimeStamp@40
+_CryptRetrieveTimeStamp@40:
+PUBLIC _CryptSIPAddProvider@4
+_CryptSIPAddProvider@4:
+PUBLIC _CryptSIPCreateIndirectData@12
+_CryptSIPCreateIndirectData@12:
+PUBLIC _CryptSIPGetCaps@8
+_CryptSIPGetCaps@8:
+PUBLIC _CryptSIPGetSealedDigest@20
+_CryptSIPGetSealedDigest@20:
+PUBLIC _CryptSIPGetSignedDataMsg@20
+_CryptSIPGetSignedDataMsg@20:
+PUBLIC _CryptSIPLoad@12
+_CryptSIPLoad@12:
+PUBLIC _CryptSIPPutSignedDataMsg@20
+_CryptSIPPutSignedDataMsg@20:
+PUBLIC _CryptSIPRemoveProvider@4
+_CryptSIPRemoveProvider@4:
+PUBLIC _CryptSIPRemoveSignedDataMsg@8
+_CryptSIPRemoveSignedDataMsg@8:
+PUBLIC _CryptSIPRetrieveSubjectGuid@12
+_CryptSIPRetrieveSubjectGuid@12:
+PUBLIC _CryptSIPRetrieveSubjectGuidForCatalogFile@12
+_CryptSIPRetrieveSubjectGuidForCatalogFile@12:
+PUBLIC _CryptSIPVerifyIndirectData@8
+_CryptSIPVerifyIndirectData@8:
+PUBLIC _CryptSetAsyncParam@16
+_CryptSetAsyncParam@16:
+PUBLIC _CryptSetKeyIdentifierProperty@24
+_CryptSetKeyIdentifierProperty@24:
+PUBLIC _CryptSetOIDFunctionValue@28
+_CryptSetOIDFunctionValue@28:
+PUBLIC _CryptSignAndEncodeCertificate@36
+_CryptSignAndEncodeCertificate@36:
+PUBLIC _CryptSignAndEncryptMessage@32
+_CryptSignAndEncryptMessage@32:
+PUBLIC _CryptSignCertificate@36
+_CryptSignCertificate@36:
+PUBLIC _CryptSignMessage@28
+_CryptSignMessage@28:
+PUBLIC _CryptSignMessageWithKey@20
+_CryptSignMessageWithKey@20:
+PUBLIC _CryptStringToBinaryA@28
+_CryptStringToBinaryA@28:
+PUBLIC _CryptStringToBinaryW@28
+_CryptStringToBinaryW@28:
+PUBLIC _CryptUninstallDefaultContext@12
+_CryptUninstallDefaultContext@12:
+PUBLIC _CryptUnprotectData@28
+_CryptUnprotectData@28:
+PUBLIC _CryptUnprotectMemory@12
+_CryptUnprotectMemory@12:
+PUBLIC _CryptUnregisterDefaultOIDFunction@12
+_CryptUnregisterDefaultOIDFunction@12:
+PUBLIC _CryptUnregisterOIDFunction@12
+_CryptUnregisterOIDFunction@12:
+PUBLIC _CryptUnregisterOIDInfo@4
+_CryptUnregisterOIDInfo@4:
+PUBLIC _CryptUpdateProtectedState@20
+_CryptUpdateProtectedState@20:
+PUBLIC _CryptVerifyCertificateSignature@20
+_CryptVerifyCertificateSignature@20:
+PUBLIC _CryptVerifyCertificateSignatureEx@32
+_CryptVerifyCertificateSignatureEx@32:
+PUBLIC _CryptVerifyDetachedMessageHash@32
+_CryptVerifyDetachedMessageHash@32:
+PUBLIC _CryptVerifyDetachedMessageSignature@32
+_CryptVerifyDetachedMessageSignature@32:
+PUBLIC _CryptVerifyMessageHash@28
+_CryptVerifyMessageHash@28:
+PUBLIC _CryptVerifyMessageSignature@28
+_CryptVerifyMessageSignature@28:
+PUBLIC _CryptVerifyMessageSignatureWithKey@24
+_CryptVerifyMessageSignatureWithKey@24:
+PUBLIC _CryptVerifyTimeStampSignature@32
+_CryptVerifyTimeStampSignature@32:
+PUBLIC _DbgInitOSS@4
+_DbgInitOSS@4:
+PUBLIC _DbgPrintf
+_DbgPrintf:
+PUBLIC _PFXExportCertStore2@16
+_PFXExportCertStore2@16:
+PUBLIC _PFXExportCertStore@16
+_PFXExportCertStore@16:
+PUBLIC _PFXExportCertStoreEx@20
+_PFXExportCertStoreEx@20:
+PUBLIC _PFXImportCertStore@12
+_PFXImportCertStore@12:
+PUBLIC _PFXIsPFXBlob@4
+_PFXIsPFXBlob@4:
+PUBLIC _PFXVerifyPassword@12
+_PFXVerifyPassword@12:
+END

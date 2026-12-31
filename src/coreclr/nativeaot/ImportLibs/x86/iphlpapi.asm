@@ -1,0 +1,624 @@
+.386
+.model flat
+.code
+PUBLIC _AddIPAddress@20
+_AddIPAddress@20:
+PUBLIC _AllocateAndGetInterfaceInfoFromStack@20
+_AllocateAndGetInterfaceInfoFromStack@20:
+PUBLIC _AllocateAndGetIpAddrTableFromStack@16
+_AllocateAndGetIpAddrTableFromStack@16:
+PUBLIC _CancelIPChangeNotify@4
+_CancelIPChangeNotify@4:
+PUBLIC _CancelIfTimestampConfigChange@4
+_CancelIfTimestampConfigChange@4:
+PUBLIC _CancelMibChangeNotify2@4
+_CancelMibChangeNotify2@4:
+PUBLIC _CaptureInterfaceHardwareCrossTimestamp@8
+_CaptureInterfaceHardwareCrossTimestamp@8:
+PUBLIC _CloseCompartment@4
+_CloseCompartment@4:
+PUBLIC _CloseGetIPPhysicalInterfaceForDestination@4
+_CloseGetIPPhysicalInterfaceForDestination@4:
+PUBLIC _ConvertCompartmentGuidToId@8
+_ConvertCompartmentGuidToId@8:
+PUBLIC _ConvertCompartmentIdToGuid@8
+_ConvertCompartmentIdToGuid@8:
+PUBLIC _ConvertGuidToStringA@12
+_ConvertGuidToStringA@12:
+PUBLIC _ConvertGuidToStringW@12
+_ConvertGuidToStringW@12:
+PUBLIC _ConvertInterfaceAliasToLuid@8
+_ConvertInterfaceAliasToLuid@8:
+PUBLIC _ConvertInterfaceGuidToLuid@8
+_ConvertInterfaceGuidToLuid@8:
+PUBLIC _ConvertInterfaceIndexToLuid@8
+_ConvertInterfaceIndexToLuid@8:
+PUBLIC _ConvertInterfaceLuidToAlias@12
+_ConvertInterfaceLuidToAlias@12:
+PUBLIC _ConvertInterfaceLuidToGuid@8
+_ConvertInterfaceLuidToGuid@8:
+PUBLIC _ConvertInterfaceLuidToIndex@8
+_ConvertInterfaceLuidToIndex@8:
+PUBLIC _ConvertInterfaceLuidToNameA@12
+_ConvertInterfaceLuidToNameA@12:
+PUBLIC _ConvertInterfaceLuidToNameW@12
+_ConvertInterfaceLuidToNameW@12:
+PUBLIC _ConvertInterfaceNameToLuidA@8
+_ConvertInterfaceNameToLuidA@8:
+PUBLIC _ConvertInterfaceNameToLuidW@8
+_ConvertInterfaceNameToLuidW@8:
+PUBLIC _ConvertInterfacePhysicalAddressToLuid@12
+_ConvertInterfacePhysicalAddressToLuid@12:
+PUBLIC _ConvertIpv4MaskToLength@8
+_ConvertIpv4MaskToLength@8:
+PUBLIC _ConvertLengthToIpv4Mask@8
+_ConvertLengthToIpv4Mask@8:
+PUBLIC _ConvertRemoteInterfaceAliasToLuid@12
+_ConvertRemoteInterfaceAliasToLuid@12:
+PUBLIC _ConvertRemoteInterfaceGuidToLuid@12
+_ConvertRemoteInterfaceGuidToLuid@12:
+PUBLIC _ConvertRemoteInterfaceIndexToLuid@12
+_ConvertRemoteInterfaceIndexToLuid@12:
+PUBLIC _ConvertRemoteInterfaceLuidToAlias@16
+_ConvertRemoteInterfaceLuidToAlias@16:
+PUBLIC _ConvertRemoteInterfaceLuidToGuid@12
+_ConvertRemoteInterfaceLuidToGuid@12:
+PUBLIC _ConvertRemoteInterfaceLuidToIndex@12
+_ConvertRemoteInterfaceLuidToIndex@12:
+PUBLIC _ConvertStringToGuidA@8
+_ConvertStringToGuidA@8:
+PUBLIC _ConvertStringToGuidW@8
+_ConvertStringToGuidW@8:
+PUBLIC _ConvertStringToInterfacePhysicalAddress@8
+_ConvertStringToInterfacePhysicalAddress@8:
+PUBLIC _CreateAnycastIpAddressEntry@4
+_CreateAnycastIpAddressEntry@4:
+PUBLIC _CreateCompartment@4
+_CreateCompartment@4:
+PUBLIC _CreateFlVirtualInterface@4
+_CreateFlVirtualInterface@4:
+PUBLIC _CreateIpForwardEntry2@4
+_CreateIpForwardEntry2@4:
+PUBLIC _CreateIpForwardEntry@4
+_CreateIpForwardEntry@4:
+PUBLIC _CreateIpNetEntry2@4
+_CreateIpNetEntry2@4:
+PUBLIC _CreateIpNetEntry@4
+_CreateIpNetEntry@4:
+PUBLIC _CreatePersistentTcpPortReservation@12
+_CreatePersistentTcpPortReservation@12:
+PUBLIC _CreatePersistentUdpPortReservation@12
+_CreatePersistentUdpPortReservation@12:
+PUBLIC _CreateProxyArpEntry@12
+_CreateProxyArpEntry@12:
+PUBLIC _CreateSortedAddressPairs@28
+_CreateSortedAddressPairs@28:
+PUBLIC _CreateUnicastIpAddressEntry@4
+_CreateUnicastIpAddressEntry@4:
+PUBLIC _DeleteAnycastIpAddressEntry@4
+_DeleteAnycastIpAddressEntry@4:
+PUBLIC _DeleteCompartment@4
+_DeleteCompartment@4:
+PUBLIC _DeleteFlVirtualInterface@4
+_DeleteFlVirtualInterface@4:
+PUBLIC _DeleteIPAddress@4
+_DeleteIPAddress@4:
+PUBLIC _DeleteIpForwardEntry2@4
+_DeleteIpForwardEntry2@4:
+PUBLIC _DeleteIpForwardEntry@4
+_DeleteIpForwardEntry@4:
+PUBLIC _DeleteIpNetEntry2@4
+_DeleteIpNetEntry2@4:
+PUBLIC _DeleteIpNetEntry@4
+_DeleteIpNetEntry@4:
+PUBLIC _DeletePersistentTcpPortReservation@8
+_DeletePersistentTcpPortReservation@8:
+PUBLIC _DeletePersistentUdpPortReservation@8
+_DeletePersistentUdpPortReservation@8:
+PUBLIC _DeleteProxyArpEntry@12
+_DeleteProxyArpEntry@12:
+PUBLIC _DeleteUnicastIpAddressEntry@4
+_DeleteUnicastIpAddressEntry@4:
+PUBLIC _DisableMediaSense@8
+_DisableMediaSense@8:
+PUBLIC _EnableRouter@8
+_EnableRouter@8:
+PUBLIC _FlushIpNetTable2@8
+_FlushIpNetTable2@8:
+PUBLIC _FlushIpNetTable@4
+_FlushIpNetTable@4:
+PUBLIC _FlushIpPathTable@4
+_FlushIpPathTable@4:
+PUBLIC _FreeDnsSettings@4
+_FreeDnsSettings@4:
+PUBLIC _FreeInterfaceDnsSettings@4
+_FreeInterfaceDnsSettings@4:
+PUBLIC _FreeMibTable@4
+_FreeMibTable@4:
+PUBLIC _GetAdapterIndex@8
+_GetAdapterIndex@8:
+PUBLIC _GetAdapterOrderMap@0
+_GetAdapterOrderMap@0:
+PUBLIC _GetAdaptersAddresses@20
+_GetAdaptersAddresses@20:
+PUBLIC _GetAdaptersInfo@8
+_GetAdaptersInfo@8:
+PUBLIC _GetAnycastIpAddressEntry@4
+_GetAnycastIpAddressEntry@4:
+PUBLIC _GetAnycastIpAddressTable@8
+_GetAnycastIpAddressTable@8:
+PUBLIC _GetBestInterface@8
+_GetBestInterface@8:
+PUBLIC _GetBestInterfaceEx@8
+_GetBestInterfaceEx@8:
+PUBLIC _GetBestRoute2@28
+_GetBestRoute2@28:
+PUBLIC _GetBestRoute@12
+_GetBestRoute@12:
+PUBLIC _GetCurrentThreadCompartmentId@0
+_GetCurrentThreadCompartmentId@0:
+PUBLIC _GetCurrentThreadCompartmentScope@8
+_GetCurrentThreadCompartmentScope@8:
+PUBLIC _GetDefaultCompartmentId@0
+_GetDefaultCompartmentId@0:
+PUBLIC _GetDnsSettings@4
+_GetDnsSettings@4:
+PUBLIC _GetExtendedTcpTable@24
+_GetExtendedTcpTable@24:
+PUBLIC _GetExtendedUdpTable@24
+_GetExtendedUdpTable@24:
+PUBLIC _GetFlVirtualInterface@4
+_GetFlVirtualInterface@4:
+PUBLIC _GetFlVirtualInterfaceTable@8
+_GetFlVirtualInterfaceTable@8:
+PUBLIC _GetFriendlyIfIndex@4
+_GetFriendlyIfIndex@4:
+PUBLIC _GetIcmpStatistics@4
+_GetIcmpStatistics@4:
+PUBLIC _GetIcmpStatisticsEx@8
+_GetIcmpStatisticsEx@8:
+PUBLIC _GetIfEntry2@4
+_GetIfEntry2@4:
+PUBLIC _GetIfEntry2Ex@8
+_GetIfEntry2Ex@8:
+PUBLIC _GetIfEntry@4
+_GetIfEntry@4:
+PUBLIC _GetIfStackTable@4
+_GetIfStackTable@4:
+PUBLIC _GetIfTable2@4
+_GetIfTable2@4:
+PUBLIC _GetIfTable2Ex@8
+_GetIfTable2Ex@8:
+PUBLIC _GetIfTable@12
+_GetIfTable@12:
+PUBLIC _GetInterfaceActiveTimestampCapabilities@8
+_GetInterfaceActiveTimestampCapabilities@8:
+PUBLIC _GetInterfaceCompartmentId@4
+_GetInterfaceCompartmentId@4:
+PUBLIC _GetInterfaceCurrentTimestampCapabilities@8
+_GetInterfaceCurrentTimestampCapabilities@8:
+PUBLIC _GetInterfaceDnsSettings@20
+_GetInterfaceDnsSettings@20:
+PUBLIC _GetInterfaceHardwareTimestampCapabilities@8
+_GetInterfaceHardwareTimestampCapabilities@8:
+PUBLIC _GetInterfaceInfo@8
+_GetInterfaceInfo@8:
+PUBLIC _GetInterfaceSupportedTimestampCapabilities@8
+_GetInterfaceSupportedTimestampCapabilities@8:
+PUBLIC _GetInvertedIfStackTable@4
+_GetInvertedIfStackTable@4:
+PUBLIC _GetIpAddrTable@12
+_GetIpAddrTable@12:
+PUBLIC _GetIpErrorString@12
+_GetIpErrorString@12:
+PUBLIC _GetIpForwardEntry2@4
+_GetIpForwardEntry2@4:
+PUBLIC _GetIpForwardTable2@8
+_GetIpForwardTable2@8:
+PUBLIC _GetIpForwardTable@12
+_GetIpForwardTable@12:
+PUBLIC _GetIpInterfaceEntry@4
+_GetIpInterfaceEntry@4:
+PUBLIC _GetIpInterfaceTable@8
+_GetIpInterfaceTable@8:
+PUBLIC _GetIpNetEntry2@4
+_GetIpNetEntry2@4:
+PUBLIC _GetIpNetTable2@8
+_GetIpNetTable2@8:
+PUBLIC _GetIpNetTable@12
+_GetIpNetTable@12:
+PUBLIC _GetIpNetworkConnectionBandwidthEstimates@12
+_GetIpNetworkConnectionBandwidthEstimates@12:
+PUBLIC _GetIpPathEntry@4
+_GetIpPathEntry@4:
+PUBLIC _GetIpPathTable@8
+_GetIpPathTable@8:
+PUBLIC _GetIpStatistics@4
+_GetIpStatistics@4:
+PUBLIC _GetIpStatisticsEx@8
+_GetIpStatisticsEx@8:
+PUBLIC _GetJobCompartmentId@4
+_GetJobCompartmentId@4:
+PUBLIC _GetMulticastIpAddressEntry@4
+_GetMulticastIpAddressEntry@4:
+PUBLIC _GetMulticastIpAddressTable@8
+_GetMulticastIpAddressTable@8:
+PUBLIC _GetNetworkConnectivityHint@4
+_GetNetworkConnectivityHint@4:
+PUBLIC _GetNetworkConnectivityHintForInterface@8
+_GetNetworkConnectivityHintForInterface@8:
+PUBLIC _GetNetworkInformation@20
+_GetNetworkInformation@20:
+PUBLIC _GetNetworkParams@8
+_GetNetworkParams@8:
+PUBLIC _GetNumberOfInterfaces@4
+_GetNumberOfInterfaces@4:
+PUBLIC _GetOwnerModuleFromPidAndInfo@20
+_GetOwnerModuleFromPidAndInfo@20:
+PUBLIC _GetOwnerModuleFromTcp6Entry@16
+_GetOwnerModuleFromTcp6Entry@16:
+PUBLIC _GetOwnerModuleFromTcpEntry@16
+_GetOwnerModuleFromTcpEntry@16:
+PUBLIC _GetOwnerModuleFromUdp6Entry@16
+_GetOwnerModuleFromUdp6Entry@16:
+PUBLIC _GetOwnerModuleFromUdpEntry@16
+_GetOwnerModuleFromUdpEntry@16:
+PUBLIC _GetPerAdapterInfo@12
+_GetPerAdapterInfo@12:
+PUBLIC _GetPerTcp6ConnectionEStats@44
+_GetPerTcp6ConnectionEStats@44:
+PUBLIC _GetPerTcp6ConnectionStats@32
+_GetPerTcp6ConnectionStats@32:
+PUBLIC _GetPerTcpConnectionEStats@44
+_GetPerTcpConnectionEStats@44:
+PUBLIC _GetPerTcpConnectionStats@32
+_GetPerTcpConnectionStats@32:
+PUBLIC _GetRTTAndHopCount@16
+_GetRTTAndHopCount@16:
+PUBLIC _GetSessionCompartmentId@4
+_GetSessionCompartmentId@4:
+PUBLIC _GetTcp6Table2@12
+_GetTcp6Table2@12:
+PUBLIC _GetTcp6Table@12
+_GetTcp6Table@12:
+PUBLIC _GetTcpStatistics@4
+_GetTcpStatistics@4:
+PUBLIC _GetTcpStatisticsEx2@8
+_GetTcpStatisticsEx2@8:
+PUBLIC _GetTcpStatisticsEx@8
+_GetTcpStatisticsEx@8:
+PUBLIC _GetTcpTable2@12
+_GetTcpTable2@12:
+PUBLIC _GetTcpTable@12
+_GetTcpTable@12:
+PUBLIC _GetTeredoPort@4
+_GetTeredoPort@4:
+PUBLIC _GetUdp6Table@12
+_GetUdp6Table@12:
+PUBLIC _GetUdpStatistics@4
+_GetUdpStatistics@4:
+PUBLIC _GetUdpStatisticsEx2@8
+_GetUdpStatisticsEx2@8:
+PUBLIC _GetUdpStatisticsEx@8
+_GetUdpStatisticsEx@8:
+PUBLIC _GetUdpTable@12
+_GetUdpTable@12:
+PUBLIC _GetUniDirectionalAdapterInfo@8
+_GetUniDirectionalAdapterInfo@8:
+PUBLIC _GetUnicastIpAddressEntry@4
+_GetUnicastIpAddressEntry@4:
+PUBLIC _GetUnicastIpAddressTable@8
+_GetUnicastIpAddressTable@8:
+PUBLIC _GetWPAOACSupportLevel@0
+_GetWPAOACSupportLevel@0:
+PUBLIC _Icmp6CreateFile@0
+_Icmp6CreateFile@0:
+PUBLIC _Icmp6ParseReplies@8
+_Icmp6ParseReplies@8:
+PUBLIC _Icmp6SendEcho2@48
+_Icmp6SendEcho2@48:
+PUBLIC _IcmpCloseHandle@4
+_IcmpCloseHandle@4:
+PUBLIC _IcmpCreateFile@0
+_IcmpCreateFile@0:
+PUBLIC _IcmpParseReplies@8
+_IcmpParseReplies@8:
+PUBLIC _IcmpSendEcho2@44
+_IcmpSendEcho2@44:
+PUBLIC _IcmpSendEcho2Ex@48
+_IcmpSendEcho2Ex@48:
+PUBLIC _IcmpSendEcho@32
+_IcmpSendEcho@32:
+PUBLIC _InitializeCompartmentEntry@4
+_InitializeCompartmentEntry@4:
+PUBLIC _InitializeFlVirtualInterfaceEntry@4
+_InitializeFlVirtualInterfaceEntry@4:
+PUBLIC _InitializeIpForwardEntry@4
+_InitializeIpForwardEntry@4:
+PUBLIC _InitializeIpInterfaceEntry@4
+_InitializeIpInterfaceEntry@4:
+PUBLIC _InitializeUnicastIpAddressEntry@4
+_InitializeUnicastIpAddressEntry@4:
+PUBLIC _InternalCleanupPersistentStore@8
+_InternalCleanupPersistentStore@8:
+PUBLIC _InternalCreateAnycastIpAddressEntry@8
+_InternalCreateAnycastIpAddressEntry@8:
+PUBLIC _InternalCreateIpForwardEntry2@8
+_InternalCreateIpForwardEntry2@8:
+PUBLIC _InternalCreateIpForwardEntry@4
+_InternalCreateIpForwardEntry@4:
+PUBLIC _InternalCreateIpNetEntry2@8
+_InternalCreateIpNetEntry2@8:
+PUBLIC _InternalCreateIpNetEntry@4
+_InternalCreateIpNetEntry@4:
+PUBLIC _InternalCreateOrRefIpForwardEntry2@8
+_InternalCreateOrRefIpForwardEntry2@8:
+PUBLIC _InternalCreateUnicastIpAddressEntry@8
+_InternalCreateUnicastIpAddressEntry@8:
+PUBLIC _InternalDeleteAnycastIpAddressEntry@8
+_InternalDeleteAnycastIpAddressEntry@8:
+PUBLIC _InternalDeleteIpForwardEntry2@8
+_InternalDeleteIpForwardEntry2@8:
+PUBLIC _InternalDeleteIpForwardEntry@4
+_InternalDeleteIpForwardEntry@4:
+PUBLIC _InternalDeleteIpNetEntry2@8
+_InternalDeleteIpNetEntry2@8:
+PUBLIC _InternalDeleteIpNetEntry@4
+_InternalDeleteIpNetEntry@4:
+PUBLIC _InternalDeleteUnicastIpAddressEntry@8
+_InternalDeleteUnicastIpAddressEntry@8:
+PUBLIC _InternalFindInterfaceByAddress@8
+_InternalFindInterfaceByAddress@8:
+PUBLIC _InternalGetAnycastIpAddressEntry@8
+_InternalGetAnycastIpAddressEntry@8:
+PUBLIC _InternalGetAnycastIpAddressTable@12
+_InternalGetAnycastIpAddressTable@12:
+PUBLIC _InternalGetBoundTcp6EndpointTable@12
+_InternalGetBoundTcp6EndpointTable@12:
+PUBLIC _InternalGetBoundTcpEndpointTable@12
+_InternalGetBoundTcpEndpointTable@12:
+PUBLIC _InternalGetForwardIpTable2@12
+_InternalGetForwardIpTable2@12:
+PUBLIC _InternalGetIPPhysicalInterfaceForDestination@28
+_InternalGetIPPhysicalInterfaceForDestination@28:
+PUBLIC _InternalGetIfEntry2@8
+_InternalGetIfEntry2@8:
+PUBLIC _InternalGetIfTable2@8
+_InternalGetIfTable2@8:
+PUBLIC _InternalGetIfTable@12
+_InternalGetIfTable@12:
+PUBLIC _InternalGetIpAddrTable@12
+_InternalGetIpAddrTable@12:
+PUBLIC _InternalGetIpForwardEntry2@8
+_InternalGetIpForwardEntry2@8:
+PUBLIC _InternalGetIpForwardTable@12
+_InternalGetIpForwardTable@12:
+PUBLIC _InternalGetIpInterfaceEntry@8
+_InternalGetIpInterfaceEntry@8:
+PUBLIC _InternalGetIpInterfaceTable@12
+_InternalGetIpInterfaceTable@12:
+PUBLIC _InternalGetIpNetEntry2@8
+_InternalGetIpNetEntry2@8:
+PUBLIC _InternalGetIpNetTable2@12
+_InternalGetIpNetTable2@12:
+PUBLIC _InternalGetIpNetTable@12
+_InternalGetIpNetTable@12:
+PUBLIC _InternalGetMulticastIpAddressEntry@8
+_InternalGetMulticastIpAddressEntry@8:
+PUBLIC _InternalGetMulticastIpAddressTable@12
+_InternalGetMulticastIpAddressTable@12:
+PUBLIC _InternalGetRtcSlotInformation@12
+_InternalGetRtcSlotInformation@12:
+PUBLIC _InternalGetTcp6Table2@12
+_InternalGetTcp6Table2@12:
+PUBLIC _InternalGetTcp6TableWithOwnerModule@12
+_InternalGetTcp6TableWithOwnerModule@12:
+PUBLIC _InternalGetTcp6TableWithOwnerPid@12
+_InternalGetTcp6TableWithOwnerPid@12:
+PUBLIC _InternalGetTcpDynamicPortRange@8
+_InternalGetTcpDynamicPortRange@8:
+PUBLIC _InternalGetTcpTable2@12
+_InternalGetTcpTable2@12:
+PUBLIC _InternalGetTcpTable@12
+_InternalGetTcpTable@12:
+PUBLIC _InternalGetTcpTableEx@12
+_InternalGetTcpTableEx@12:
+PUBLIC _InternalGetTcpTableWithOwnerModule@12
+_InternalGetTcpTableWithOwnerModule@12:
+PUBLIC _InternalGetTcpTableWithOwnerPid@12
+_InternalGetTcpTableWithOwnerPid@12:
+PUBLIC _InternalGetTunnelPhysicalAdapter@8
+_InternalGetTunnelPhysicalAdapter@8:
+PUBLIC _InternalGetUdp6Table2@12
+_InternalGetUdp6Table2@12:
+PUBLIC _InternalGetUdp6TableWithOwnerModule@12
+_InternalGetUdp6TableWithOwnerModule@12:
+PUBLIC _InternalGetUdp6TableWithOwnerPid@12
+_InternalGetUdp6TableWithOwnerPid@12:
+PUBLIC _InternalGetUdpDynamicPortRange@8
+_InternalGetUdpDynamicPortRange@8:
+PUBLIC _InternalGetUdpTable2@12
+_InternalGetUdpTable2@12:
+PUBLIC _InternalGetUdpTable@12
+_InternalGetUdpTable@12:
+PUBLIC _InternalGetUdpTableEx@12
+_InternalGetUdpTableEx@12:
+PUBLIC _InternalGetUdpTableWithOwnerModule@12
+_InternalGetUdpTableWithOwnerModule@12:
+PUBLIC _InternalGetUdpTableWithOwnerPid@12
+_InternalGetUdpTableWithOwnerPid@12:
+PUBLIC _InternalGetUnicastIpAddressEntry@8
+_InternalGetUnicastIpAddressEntry@8:
+PUBLIC _InternalGetUnicastIpAddressTable@12
+_InternalGetUnicastIpAddressTable@12:
+PUBLIC _InternalIcmpCreateFileEx@4
+_InternalIcmpCreateFileEx@4:
+PUBLIC _InternalSetIfEntry@4
+_InternalSetIfEntry@4:
+PUBLIC _InternalSetIpForwardEntry2@8
+_InternalSetIpForwardEntry2@8:
+PUBLIC _InternalSetIpForwardEntry@4
+_InternalSetIpForwardEntry@4:
+PUBLIC _InternalSetIpInterfaceEntry@8
+_InternalSetIpInterfaceEntry@8:
+PUBLIC _InternalSetIpNetEntry2@8
+_InternalSetIpNetEntry2@8:
+PUBLIC _InternalSetIpNetEntry@4
+_InternalSetIpNetEntry@4:
+PUBLIC _InternalSetIpStats@4
+_InternalSetIpStats@4:
+PUBLIC _InternalSetTcpDynamicPortRange@8
+_InternalSetTcpDynamicPortRange@8:
+PUBLIC _InternalSetTcpEntry@4
+_InternalSetTcpEntry@4:
+PUBLIC _InternalSetTeredoPort@4
+_InternalSetTeredoPort@4:
+PUBLIC _InternalSetUdpDynamicPortRange@8
+_InternalSetUdpDynamicPortRange@8:
+PUBLIC _InternalSetUnicastIpAddressEntry@8
+_InternalSetUnicastIpAddressEntry@8:
+PUBLIC _IpReleaseAddress@4
+_IpReleaseAddress@4:
+PUBLIC _IpRenewAddress@4
+_IpRenewAddress@4:
+PUBLIC _LookupPersistentTcpPortReservation@12
+_LookupPersistentTcpPortReservation@12:
+PUBLIC _LookupPersistentUdpPortReservation@12
+_LookupPersistentUdpPortReservation@12:
+PUBLIC _NTPTimeToNTFileTime@12
+_NTPTimeToNTFileTime@12:
+PUBLIC _NTTimeToNTPTime@8
+_NTTimeToNTPTime@8:
+PUBLIC _NhGetGuidFromInterfaceName@16
+_NhGetGuidFromInterfaceName@16:
+PUBLIC _NhGetInterfaceDescriptionFromGuid@20
+_NhGetInterfaceDescriptionFromGuid@20:
+PUBLIC _NhGetInterfaceNameFromDeviceGuid@20
+_NhGetInterfaceNameFromDeviceGuid@20:
+PUBLIC _NhGetInterfaceNameFromGuid@20
+_NhGetInterfaceNameFromGuid@20:
+PUBLIC _NhpAllocateAndGetInterfaceInfoFromStack@20
+_NhpAllocateAndGetInterfaceInfoFromStack@20:
+PUBLIC _NotifyAddrChange@8
+_NotifyAddrChange@8:
+PUBLIC _NotifyCompartmentChange@16
+_NotifyCompartmentChange@16:
+PUBLIC _NotifyIfTimestampConfigChange@12
+_NotifyIfTimestampConfigChange@12:
+PUBLIC _NotifyIpInterfaceChange@20
+_NotifyIpInterfaceChange@20:
+PUBLIC _NotifyNetworkConnectivityHintChange@16
+_NotifyNetworkConnectivityHintChange@16:
+PUBLIC _NotifyRouteChange2@20
+_NotifyRouteChange2@20:
+PUBLIC _NotifyRouteChange@8
+_NotifyRouteChange@8:
+PUBLIC _NotifyStableUnicastIpAddressTable@20
+_NotifyStableUnicastIpAddressTable@20:
+PUBLIC _NotifyTeredoPortChange@16
+_NotifyTeredoPortChange@16:
+PUBLIC _NotifyUnicastIpAddressChange@20
+_NotifyUnicastIpAddressChange@20:
+PUBLIC _OpenCompartment@8
+_OpenCompartment@8:
+PUBLIC _ParseNetworkString@20
+_ParseNetworkString@20:
+PUBLIC _PfAddFiltersToInterface@24
+_PfAddFiltersToInterface@24:
+PUBLIC _PfAddGlobalFilterToInterface@8
+_PfAddGlobalFilterToInterface@8:
+PUBLIC _PfBindInterfaceToIPAddress@12
+_PfBindInterfaceToIPAddress@12:
+PUBLIC _PfBindInterfaceToIndex@16
+_PfBindInterfaceToIndex@16:
+PUBLIC _PfCreateInterface@24
+_PfCreateInterface@24:
+PUBLIC _PfDeleteInterface@4
+_PfDeleteInterface@4:
+PUBLIC _PfDeleteLog@0
+_PfDeleteLog@0:
+PUBLIC _PfGetInterfaceStatistics@16
+_PfGetInterfaceStatistics@16:
+PUBLIC _PfMakeLog@4
+_PfMakeLog@4:
+PUBLIC _PfRebindFilters@8
+_PfRebindFilters@8:
+PUBLIC _PfRemoveFilterHandles@12
+_PfRemoveFilterHandles@12:
+PUBLIC _PfRemoveFiltersFromInterface@20
+_PfRemoveFiltersFromInterface@20:
+PUBLIC _PfRemoveGlobalFilterFromInterface@8
+_PfRemoveGlobalFilterFromInterface@8:
+PUBLIC _PfSetLogBuffer@28
+_PfSetLogBuffer@28:
+PUBLIC _PfTestPacket@20
+_PfTestPacket@20:
+PUBLIC _PfUnBindInterface@4
+_PfUnBindInterface@4:
+PUBLIC _RegisterInterfaceTimestampConfigChange@12
+_RegisterInterfaceTimestampConfigChange@12:
+PUBLIC _ResolveIpNetEntry2@8
+_ResolveIpNetEntry2@8:
+PUBLIC _ResolveNeighbor@12
+_ResolveNeighbor@12:
+PUBLIC _RestoreMediaSense@8
+_RestoreMediaSense@8:
+PUBLIC _SendARP@16
+_SendARP@16:
+PUBLIC _SetAdapterIpAddress@20
+_SetAdapterIpAddress@20:
+PUBLIC _SetCurrentThreadCompartmentId@4
+_SetCurrentThreadCompartmentId@4:
+PUBLIC _SetCurrentThreadCompartmentScope@4
+_SetCurrentThreadCompartmentScope@4:
+PUBLIC _SetDnsSettings@4
+_SetDnsSettings@4:
+PUBLIC _SetFlVirtualInterface@4
+_SetFlVirtualInterface@4:
+PUBLIC _SetIfEntry@4
+_SetIfEntry@4:
+PUBLIC _SetInterfaceDnsSettings@20
+_SetInterfaceDnsSettings@20:
+PUBLIC _SetIpForwardEntry2@4
+_SetIpForwardEntry2@4:
+PUBLIC _SetIpForwardEntry@4
+_SetIpForwardEntry@4:
+PUBLIC _SetIpInterfaceEntry@4
+_SetIpInterfaceEntry@4:
+PUBLIC _SetIpNetEntry2@4
+_SetIpNetEntry2@4:
+PUBLIC _SetIpNetEntry@4
+_SetIpNetEntry@4:
+PUBLIC _SetIpStatistics@4
+_SetIpStatistics@4:
+PUBLIC _SetIpStatisticsEx@8
+_SetIpStatisticsEx@8:
+PUBLIC _SetIpTTL@4
+_SetIpTTL@4:
+PUBLIC _SetJobCompartmentId@8
+_SetJobCompartmentId@8:
+PUBLIC _SetNetworkInformation@12
+_SetNetworkInformation@12:
+PUBLIC _SetPerTcp6ConnectionEStats@24
+_SetPerTcp6ConnectionEStats@24:
+PUBLIC _SetPerTcp6ConnectionStats@20
+_SetPerTcp6ConnectionStats@20:
+PUBLIC _SetPerTcpConnectionEStats@24
+_SetPerTcpConnectionEStats@24:
+PUBLIC _SetPerTcpConnectionStats@20
+_SetPerTcpConnectionStats@20:
+PUBLIC _SetSessionCompartmentId@8
+_SetSessionCompartmentId@8:
+PUBLIC _SetTcpEntry@4
+_SetTcpEntry@4:
+PUBLIC _SetUnicastIpAddressEntry@4
+_SetUnicastIpAddressEntry@4:
+PUBLIC _UnenableRouter@8
+_UnenableRouter@8:
+PUBLIC _UnregisterInterfaceTimestampConfigChange@4
+_UnregisterInterfaceTimestampConfigChange@4:
+PUBLIC _if_indextoname@8
+_if_indextoname@8:
+PUBLIC _if_nametoindex@4
+_if_nametoindex@4:
+END

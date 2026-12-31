@@ -2,8 +2,17 @@ project(msvcrt)
 
 if (CLR_CMAKE_HOST_ARCH_ARM64)
   set(LIB_MACHINE_FLAG arm64)
+elseif (CLR_CMAKE_HOST_ARCH_I386)
+  set(LIB_MACHINE_FLAG x86)
 else()
   set(LIB_MACHINE_FLAG x64)
+endif()
+
+# x86 exports a few extra x87 functions from api-ms-win-crt-runtime.
+if (EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/${LIB_MACHINE_FLAG}/api-ms-win-crt-runtime-l1-1-0.def)
+  set(RUNTIME_DEF_FILE ${CMAKE_CURRENT_SOURCE_DIR}/${LIB_MACHINE_FLAG}/api-ms-win-crt-runtime-l1-1-0.def)
+else()
+  set(RUNTIME_DEF_FILE ${CMAKE_CURRENT_SOURCE_DIR}/api-ms-win-crt-runtime-l1-1-0.def)
 endif()
 
 add_custom_command(
@@ -96,8 +105,8 @@ install (FILES ${CMAKE_CURRENT_BINARY_DIR}/api-ms-win-crt-process-l1-1-0.lib DES
 
 add_custom_command(
   OUTPUT api-ms-win-crt-runtime-l1-1-0.lib
-  COMMAND lib.exe /machine:${LIB_MACHINE_FLAG} /def:${CMAKE_CURRENT_SOURCE_DIR}/api-ms-win-crt-runtime-l1-1-0.def /out:api-ms-win-crt-runtime-l1-1-0.lib
-  DEPENDS ${CMAKE_CURRENT_SOURCE_DIR}/api-ms-win-crt-runtime-l1-1-0.def
+  COMMAND lib.exe /machine:${LIB_MACHINE_FLAG} /def:${RUNTIME_DEF_FILE} /out:api-ms-win-crt-runtime-l1-1-0.lib
+  DEPENDS ${RUNTIME_DEF_FILE}
   VERBATIM)
 add_custom_target(runtimelib ALL
     DEPENDS api-ms-win-crt-runtime-l1-1-0.lib

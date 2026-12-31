@@ -1,0 +1,22 @@
+.386
+.model flat
+.code
+PUBLIC _CreateDirect3D11DeviceFromDXGIDevice@8
+_CreateDirect3D11DeviceFromDXGIDevice@8:
+PUBLIC _CreateDirect3D11SurfaceFromDXGISurface@8
+_CreateDirect3D11SurfaceFromDXGISurface@8:
+PUBLIC _D3D11CoreCreateDevice@40
+_D3D11CoreCreateDevice@40:
+PUBLIC _D3D11CoreCreateLayeredDevice@20
+_D3D11CoreCreateLayeredDevice@20:
+PUBLIC _D3D11CoreGetLayeredDeviceSize@8
+_D3D11CoreGetLayeredDeviceSize@8:
+PUBLIC _D3D11CoreRegisterLayers@8
+_D3D11CoreRegisterLayers@8:
+PUBLIC _D3D11CreateDevice@40
+_D3D11CreateDevice@40:
+PUBLIC _D3D11CreateDeviceAndSwapChain@48
+_D3D11CreateDeviceAndSwapChain@48:
+PUBLIC _D3D11On12CreateDevice@40
+_D3D11On12CreateDevice@40:
+END

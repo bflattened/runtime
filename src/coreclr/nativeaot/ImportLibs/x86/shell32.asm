@@ -1,0 +1,792 @@
+.386
+.model flat
+.code
+PUBLIC _AssocCreateForClasses@16
+_AssocCreateForClasses@16:
+PUBLIC _AssocElemCreateForKey@16
+_AssocElemCreateForKey@16:
+PUBLIC _AssocGetDetailsOfPropKey@20
+_AssocGetDetailsOfPropKey@20:
+PUBLIC _CDefFolderMenu_Create2@36
+_CDefFolderMenu_Create2@36:
+PUBLIC _CIDLData_CreateFromIDArray@16
+_CIDLData_CreateFromIDArray@16:
+PUBLIC _CallFileCopyHook@32
+_CallFileCopyHook@32:
+PUBLIC _CheckEscapesW@8
+_CheckEscapesW@8:
+PUBLIC _CommandLineToArgvW@8
+_CommandLineToArgvW@8:
+PUBLIC _DAD_AutoScroll@12
+_DAD_AutoScroll@12:
+PUBLIC _DAD_DragEnterEx2@16
+_DAD_DragEnterEx2@16:
+PUBLIC _DAD_DragEnterEx@12
+_DAD_DragEnterEx@12:
+PUBLIC _DAD_DragLeave@0
+_DAD_DragLeave@0:
+PUBLIC _DAD_DragMove@8
+_DAD_DragMove@8:
+PUBLIC _DAD_SetDragImage@8
+_DAD_SetDragImage@8:
+PUBLIC _DAD_ShowDragImage@4
+_DAD_ShowDragImage@4:
+PUBLIC _DoEnvironmentSubstA@8
+_DoEnvironmentSubstA@8:
+PUBLIC _DoEnvironmentSubstW@8
+_DoEnvironmentSubstW@8:
+PUBLIC _DragAcceptFiles@8
+_DragAcceptFiles@8:
+PUBLIC _DragFinish@4
+_DragFinish@4:
+PUBLIC _DragQueryFile@16
+_DragQueryFile@16:
+PUBLIC _DragQueryFileA@16
+_DragQueryFileA@16:
+PUBLIC _DragQueryFileAorW@24
+_DragQueryFileAorW@24:
+PUBLIC _DragQueryFileW@16
+_DragQueryFileW@16:
+PUBLIC _DragQueryPoint@8
+_DragQueryPoint@8:
+PUBLIC _DriveType@4
+_DriveType@4:
+PUBLIC _DuplicateIcon@8
+_DuplicateIcon@8:
+PUBLIC _ExtractAssociatedIconA@12
+_ExtractAssociatedIconA@12:
+PUBLIC _ExtractAssociatedIconExA@16
+_ExtractAssociatedIconExA@16:
+PUBLIC _ExtractAssociatedIconExW@16
+_ExtractAssociatedIconExW@16:
+PUBLIC _ExtractAssociatedIconW@12
+_ExtractAssociatedIconW@12:
+PUBLIC _ExtractIconA@12
+_ExtractIconA@12:
+PUBLIC _ExtractIconEx@20
+_ExtractIconEx@20:
+PUBLIC _ExtractIconExA@20
+_ExtractIconExA@20:
+PUBLIC _ExtractIconExW@20
+_ExtractIconExW@20:
+PUBLIC _ExtractIconW@12
+_ExtractIconW@12:
+PUBLIC _FindExecutableA@12
+_FindExecutableA@12:
+PUBLIC _FindExecutableW@12
+_FindExecutableW@12:
+PUBLIC _GetCurrentProcessExplicitAppUserModelID@4
+_GetCurrentProcessExplicitAppUserModelID@4:
+PUBLIC _GetFileNameFromBrowse@28
+_GetFileNameFromBrowse@28:
+PUBLIC _ILAppendID@12
+_ILAppendID@12:
+PUBLIC _ILClone@4
+_ILClone@4:
+PUBLIC _ILCloneFirst@4
+_ILCloneFirst@4:
+PUBLIC _ILCombine@8
+_ILCombine@8:
+PUBLIC _ILCreateFromPath@4
+_ILCreateFromPath@4:
+PUBLIC _ILCreateFromPathA@4
+_ILCreateFromPathA@4:
+PUBLIC _ILCreateFromPathW@4
+_ILCreateFromPathW@4:
+PUBLIC _ILFindChild@8
+_ILFindChild@8:
+PUBLIC _ILFindLastID@4
+_ILFindLastID@4:
+PUBLIC _ILFree@4
+_ILFree@4:
+PUBLIC _ILGetNext@4
+_ILGetNext@4:
+PUBLIC _ILGetSize@4
+_ILGetSize@4:
+PUBLIC _ILIsEqual@8
+_ILIsEqual@8:
+PUBLIC _ILIsParent@12
+_ILIsParent@12:
+PUBLIC _ILLoadFromStreamEx@8
+_ILLoadFromStreamEx@8:
+PUBLIC _ILRemoveLastID@4
+_ILRemoveLastID@4:
+PUBLIC _ILSaveToStream@8
+_ILSaveToStream@8:
+PUBLIC _InitNetworkAddressControl@0
+_InitNetworkAddressControl@0:
+PUBLIC _IsLFNDrive@4
+_IsLFNDrive@4:
+PUBLIC _IsLFNDriveA@4
+_IsLFNDriveA@4:
+PUBLIC _IsLFNDriveW@4
+_IsLFNDriveW@4:
+PUBLIC _IsNetDrive@4
+_IsNetDrive@4:
+PUBLIC _IsUserAnAdmin@0
+_IsUserAnAdmin@0:
+PUBLIC _OpenRegStream@16
+_OpenRegStream@16:
+PUBLIC _PathCleanupSpec@8
+_PathCleanupSpec@8:
+PUBLIC _PathGetShortPath@4
+_PathGetShortPath@4:
+PUBLIC _PathIsExe@4
+_PathIsExe@4:
+PUBLIC _PathIsSlowA@8
+_PathIsSlowA@8:
+PUBLIC _PathIsSlowW@8
+_PathIsSlowW@8:
+PUBLIC _PathMakeUniqueName@20
+_PathMakeUniqueName@20:
+PUBLIC _PathQualify@4
+_PathQualify@4:
+PUBLIC _PathResolve@12
+_PathResolve@12:
+PUBLIC _PathYetAnotherMakeUniqueName@16
+_PathYetAnotherMakeUniqueName@16:
+PUBLIC _PickIconDlg@16
+_PickIconDlg@16:
+PUBLIC _PifMgr_CloseProperties@8
+_PifMgr_CloseProperties@8:
+PUBLIC _PifMgr_GetProperties@20
+_PifMgr_GetProperties@20:
+PUBLIC _PifMgr_OpenProperties@16
+_PifMgr_OpenProperties@16:
+PUBLIC _PifMgr_SetProperties@20
+_PifMgr_SetProperties@20:
+PUBLIC _ReadCabinetState@8
+_ReadCabinetState@8:
+PUBLIC _RealDriveType@8
+_RealDriveType@8:
+PUBLIC _RestartDialog@12
+_RestartDialog@12:
+PUBLIC _RestartDialogEx@16
+_RestartDialogEx@16:
+PUBLIC _SHAddDefaultPropertiesByExt@8
+_SHAddDefaultPropertiesByExt@8:
+PUBLIC _SHAddFromPropSheetExtArray@12
+_SHAddFromPropSheetExtArray@12:
+PUBLIC _SHAddToRecentDocs@8
+_SHAddToRecentDocs@8:
+PUBLIC _SHAlloc@4
+_SHAlloc@4:
+PUBLIC _SHAppBarMessage@8
+_SHAppBarMessage@8:
+PUBLIC _SHAssocEnumHandlers@12
+_SHAssocEnumHandlers@12:
+PUBLIC _SHAssocEnumHandlersForProtocolByApplication@12
+_SHAssocEnumHandlersForProtocolByApplication@12:
+PUBLIC _SHBindToFolderIDListParent@20
+_SHBindToFolderIDListParent@20:
+PUBLIC _SHBindToFolderIDListParentEx@24
+_SHBindToFolderIDListParentEx@24:
+PUBLIC _SHBindToObject@20
+_SHBindToObject@20:
+PUBLIC _SHBindToParent@16
+_SHBindToParent@16:
+PUBLIC _SHBrowseForFolder@4
+_SHBrowseForFolder@4:
+PUBLIC _SHBrowseForFolderA@4
+_SHBrowseForFolderA@4:
+PUBLIC _SHBrowseForFolderW@4
+_SHBrowseForFolderW@4:
+PUBLIC _SHCLSIDFromString@8
+_SHCLSIDFromString@8:
+PUBLIC _SHChangeNotification_Lock@16
+_SHChangeNotification_Lock@16:
+PUBLIC _SHChangeNotification_Unlock@4
+_SHChangeNotification_Unlock@4:
+PUBLIC _SHChangeNotify@16
+_SHChangeNotify@16:
+PUBLIC _SHChangeNotifyDeregister@4
+_SHChangeNotifyDeregister@4:
+PUBLIC _SHChangeNotifyRegister@24
+_SHChangeNotifyRegister@24:
+PUBLIC _SHChangeNotifyRegisterThread@4
+_SHChangeNotifyRegisterThread@4:
+PUBLIC _SHCloneSpecialIDList@12
+_SHCloneSpecialIDList@12:
+PUBLIC _SHCoCreateInstance@20
+_SHCoCreateInstance@20:
+PUBLIC _SHCoCreateInstanceWorker@20
+_SHCoCreateInstanceWorker@20:
+PUBLIC _SHCreateAssociationRegistration@8
+_SHCreateAssociationRegistration@8:
+PUBLIC _SHCreateCategoryEnum@44
+_SHCreateCategoryEnum@44:
+PUBLIC _SHCreateDataObject@24
+_SHCreateDataObject@24:
+PUBLIC _SHCreateDefaultContextMenu@12
+_SHCreateDefaultContextMenu@12:
+PUBLIC _SHCreateDefaultExtractIcon@8
+_SHCreateDefaultExtractIcon@8:
+PUBLIC _SHCreateDefaultPropertiesOp@8
+_SHCreateDefaultPropertiesOp@8:
+PUBLIC _SHCreateDirectory@8
+_SHCreateDirectory@8:
+PUBLIC _SHCreateDirectoryExA@12
+_SHCreateDirectoryExA@12:
+PUBLIC _SHCreateDirectoryExW@12
+_SHCreateDirectoryExW@12:
+PUBLIC _SHCreateDrvExtIcon@12
+_SHCreateDrvExtIcon@12:
+PUBLIC _SHCreateFileExtractIconW@16
+_SHCreateFileExtractIconW@16:
+PUBLIC _SHCreateItemFromIDList@12
+_SHCreateItemFromIDList@12:
+PUBLIC _SHCreateItemFromParsingName@16
+_SHCreateItemFromParsingName@16:
+PUBLIC _SHCreateItemFromRelativeName@20
+_SHCreateItemFromRelativeName@20:
+PUBLIC _SHCreateItemInKnownFolder@20
+_SHCreateItemInKnownFolder@20:
+PUBLIC _SHCreateItemWithParent@20
+_SHCreateItemWithParent@20:
+PUBLIC _SHCreateProcessAsUserW@4
+_SHCreateProcessAsUserW@4:
+PUBLIC _SHCreatePropSheetExtArray@12
+_SHCreatePropSheetExtArray@12:
+PUBLIC _SHCreateQueryCancelAutoPlayMoniker@4
+_SHCreateQueryCancelAutoPlayMoniker@4:
+PUBLIC _SHCreateShellFolderView@8
+_SHCreateShellFolderView@8:
+PUBLIC _SHCreateShellFolderViewEx@8
+_SHCreateShellFolderViewEx@8:
+PUBLIC _SHCreateShellItem@16
+_SHCreateShellItem@16:
+PUBLIC _SHCreateShellItemArray@20
+_SHCreateShellItemArray@20:
+PUBLIC _SHCreateShellItemArrayFromDataObject@12
+_SHCreateShellItemArrayFromDataObject@12:
+PUBLIC _SHCreateShellItemArrayFromIDLists@12
+_SHCreateShellItemArrayFromIDLists@12:
+PUBLIC _SHCreateShellItemArrayFromShellItem@12
+_SHCreateShellItemArrayFromShellItem@12:
+PUBLIC _SHCreateStdEnumFmtEtc@12
+_SHCreateStdEnumFmtEtc@12:
+PUBLIC _SHDefExtractIconA@24
+_SHDefExtractIconA@24:
+PUBLIC _SHDefExtractIconW@24
+_SHDefExtractIconW@24:
+PUBLIC _SHDestroyPropSheetExtArray@4
+_SHDestroyPropSheetExtArray@4:
+PUBLIC _SHDoDragDrop@20
+_SHDoDragDrop@20:
+PUBLIC _SHELL32_AddToBackIconTable@8
+_SHELL32_AddToBackIconTable@8:
+PUBLIC _SHELL32_AddToFrontIconTable@16
+_SHELL32_AddToFrontIconTable@16:
+PUBLIC _SHELL32_AreAllItemsAvailable@16
+_SHELL32_AreAllItemsAvailable@16:
+PUBLIC _SHELL32_CCommonPlacesFolder_CreateInstance@12
+_SHELL32_CCommonPlacesFolder_CreateInstance@12:
+PUBLIC _SHELL32_CDBurn_CloseSession@4
+_SHELL32_CDBurn_CloseSession@4:
+PUBLIC _SHELL32_CDBurn_DriveSupportedForDataBurn@4
+_SHELL32_CDBurn_DriveSupportedForDataBurn@4:
+PUBLIC _SHELL32_CDBurn_Erase@4
+_SHELL32_CDBurn_Erase@4:
+PUBLIC _SHELL32_CDBurn_GetCDInfo@12
+_SHELL32_CDBurn_GetCDInfo@12:
+PUBLIC _SHELL32_CDBurn_GetLiveFSDiscInfo@12
+_SHELL32_CDBurn_GetLiveFSDiscInfo@12:
+PUBLIC _SHELL32_CDBurn_GetStagingPathOrNormalPath@8
+_SHELL32_CDBurn_GetStagingPathOrNormalPath@8:
+PUBLIC _SHELL32_CDBurn_GetTaskInfo@20
+_SHELL32_CDBurn_GetTaskInfo@20:
+PUBLIC _SHELL32_CDBurn_IsBlankDisc2@4
+_SHELL32_CDBurn_IsBlankDisc2@4:
+PUBLIC _SHELL32_CDBurn_IsBlankDisc@4
+_SHELL32_CDBurn_IsBlankDisc@4:
+PUBLIC _SHELL32_CDBurn_IsLiveFS@8
+_SHELL32_CDBurn_IsLiveFS@8:
+PUBLIC _SHELL32_CDBurn_OnDeviceChange@8
+_SHELL32_CDBurn_OnDeviceChange@8:
+PUBLIC _SHELL32_CDBurn_OnEject@8
+_SHELL32_CDBurn_OnEject@8:
+PUBLIC _SHELL32_CDBurn_OnMediaChange@8
+_SHELL32_CDBurn_OnMediaChange@8:
+PUBLIC _SHELL32_CDefFolderMenu_Create2@36
+_SHELL32_CDefFolderMenu_Create2@36:
+PUBLIC _SHELL32_CDefFolderMenu_Create2Ex@36
+_SHELL32_CDefFolderMenu_Create2Ex@36:
+PUBLIC _SHELL32_CDefFolderMenu_MergeMenu@16
+_SHELL32_CDefFolderMenu_MergeMenu@16:
+PUBLIC _SHELL32_CDrivesContextMenu_Create@20
+_SHELL32_CDrivesContextMenu_Create@20:
+PUBLIC _SHELL32_CDrivesDropTarget_Create@12
+_SHELL32_CDrivesDropTarget_Create@12:
+PUBLIC _SHELL32_CDrives_CreateSFVCB@8
+_SHELL32_CDrives_CreateSFVCB@8:
+PUBLIC _SHELL32_CFSDropTarget_CreateInstance@12
+_SHELL32_CFSDropTarget_CreateInstance@12:
+PUBLIC _SHELL32_CFSFolderCallback_Create@8
+_SHELL32_CFSFolderCallback_Create@8:
+PUBLIC _SHELL32_CFillPropertiesTask_CreateInstance@16
+_SHELL32_CFillPropertiesTask_CreateInstance@16:
+PUBLIC _SHELL32_CLibraryDropTarget_CreateInstance@16
+_SHELL32_CLibraryDropTarget_CreateInstance@16:
+PUBLIC _SHELL32_CLocationContextMenu_Create@16
+_SHELL32_CLocationContextMenu_Create@16:
+PUBLIC _SHELL32_CLocationFolderUI_CreateInstance@16
+_SHELL32_CLocationFolderUI_CreateInstance@16:
+PUBLIC _SHELL32_CMountPoint_DoAutorun@8
+_SHELL32_CMountPoint_DoAutorun@8:
+PUBLIC _SHELL32_CMountPoint_DoAutorunPrompt@4
+_SHELL32_CMountPoint_DoAutorunPrompt@4:
+PUBLIC _SHELL32_CMountPoint_IsAutoRunDriveAndEnabledByPolicy@4
+_SHELL32_CMountPoint_IsAutoRunDriveAndEnabledByPolicy@4:
+PUBLIC _SHELL32_CMountPoint_ProcessAutoRunFile@4
+_SHELL32_CMountPoint_ProcessAutoRunFile@4:
+PUBLIC _SHELL32_CMountPoint_WantAutorunUI@4
+_SHELL32_CMountPoint_WantAutorunUI@4:
+PUBLIC _SHELL32_CMountPoint_WantAutorunUIGetReady@4
+_SHELL32_CMountPoint_WantAutorunUIGetReady@4:
+PUBLIC _SHELL32_CNetFolderUI_CreateInstance@12
+_SHELL32_CNetFolderUI_CreateInstance@12:
+PUBLIC _SHELL32_CPL_CategoryIdArrayFromVariant@8
+_SHELL32_CPL_CategoryIdArrayFromVariant@8:
+PUBLIC _SHELL32_CPL_IsLegacyCanonicalNameListedUnderKey@8
+_SHELL32_CPL_IsLegacyCanonicalNameListedUnderKey@8:
+PUBLIC _SHELL32_CPL_ModifyWowDisplayName@8
+_SHELL32_CPL_ModifyWowDisplayName@8:
+PUBLIC _SHELL32_CRecentDocsContextMenu_CreateInstance@12
+_SHELL32_CRecentDocsContextMenu_CreateInstance@12:
+PUBLIC _SHELL32_CTransferConfirmation_CreateInstance@12
+_SHELL32_CTransferConfirmation_CreateInstance@12:
+PUBLIC _SHELL32_CallFileCopyHooks@28
+_SHELL32_CallFileCopyHooks@28:
+PUBLIC _SHELL32_CanDisplayWin8CopyDialog@0
+_SHELL32_CanDisplayWin8CopyDialog@0:
+PUBLIC _SHELL32_CloseAutoplayPrompt@4
+_SHELL32_CloseAutoplayPrompt@4:
+PUBLIC _SHELL32_CommandLineFromMsiDescriptor@12
+_SHELL32_CommandLineFromMsiDescriptor@12:
+PUBLIC _SHELL32_CopySecondaryTiles@4
+_SHELL32_CopySecondaryTiles@4:
+PUBLIC _SHELL32_CreateConfirmationInterrupt@12
+_SHELL32_CreateConfirmationInterrupt@12:
+PUBLIC _SHELL32_CreateConflictInterrupt@20
+_SHELL32_CreateConflictInterrupt@20:
+PUBLIC _SHELL32_CreateDefaultOperationDataProvider@8
+_SHELL32_CreateDefaultOperationDataProvider@8:
+PUBLIC _SHELL32_CreateFileFolderContextMenu@20
+_SHELL32_CreateFileFolderContextMenu@20:
+PUBLIC _SHELL32_CreateLinkInfoW@8
+_SHELL32_CreateLinkInfoW@8:
+PUBLIC _SHELL32_CreateQosRecorder@12
+_SHELL32_CreateQosRecorder@12:
+PUBLIC _SHELL32_CreateSharePointView@12
+_SHELL32_CreateSharePointView@12:
+PUBLIC _SHELL32_Create_IEnumUICommand@16
+_SHELL32_Create_IEnumUICommand@16:
+PUBLIC _SHELL32_DestroyLinkInfo@4
+_SHELL32_DestroyLinkInfo@4:
+PUBLIC _SHELL32_EncryptDirectory@4
+_SHELL32_EncryptDirectory@4:
+PUBLIC _SHELL32_EncryptedFileKeyInfo@12
+_SHELL32_EncryptedFileKeyInfo@12:
+PUBLIC _SHELL32_EnumCommonTasks@8
+_SHELL32_EnumCommonTasks@8:
+PUBLIC _SHELL32_FreeEncryptedFileKeyInfo@4
+_SHELL32_FreeEncryptedFileKeyInfo@4:
+PUBLIC _SHELL32_GenerateAppID@16
+_SHELL32_GenerateAppID@16:
+PUBLIC _SHELL32_GetAppIDRoot@16
+_SHELL32_GetAppIDRoot@16:
+PUBLIC _SHELL32_GetCommandProviderForFolderType@8
+_SHELL32_GetCommandProviderForFolderType@8:
+PUBLIC _SHELL32_GetDPIAdjustedLogicalSize@12
+_SHELL32_GetDPIAdjustedLogicalSize@12:
+PUBLIC _SHELL32_GetDiskCleanupPath@8
+_SHELL32_GetDiskCleanupPath@8:
+PUBLIC _SHELL32_GetFileNameFromBrowse@28
+_SHELL32_GetFileNameFromBrowse@28:
+PUBLIC _SHELL32_GetIconOverlayManager@4
+_SHELL32_GetIconOverlayManager@4:
+PUBLIC _SHELL32_GetLinkInfoData@12
+_SHELL32_GetLinkInfoData@12:
+PUBLIC _SHELL32_GetRatingBucket@8
+_SHELL32_GetRatingBucket@8:
+PUBLIC _SHELL32_GetSqmableFileName@12
+_SHELL32_GetSqmableFileName@12:
+PUBLIC _SHELL32_GetThumbnailAdornerFromFactory2@16
+_SHELL32_GetThumbnailAdornerFromFactory2@16:
+PUBLIC _SHELL32_GetThumbnailAdornerFromFactory@12
+_SHELL32_GetThumbnailAdornerFromFactory@12:
+PUBLIC _SHELL32_HandleUnrecognizedFileSystem@16
+_SHELL32_HandleUnrecognizedFileSystem@16:
+PUBLIC _SHELL32_IconCacheCreate@0
+_SHELL32_IconCacheCreate@0:
+PUBLIC _SHELL32_IconCacheDestroy@4
+_SHELL32_IconCacheDestroy@4:
+PUBLIC _SHELL32_IconCacheHandleAssociationChanged@0
+_SHELL32_IconCacheHandleAssociationChanged@0:
+PUBLIC _SHELL32_IconCacheRestore@4
+_SHELL32_IconCacheRestore@4:
+PUBLIC _SHELL32_IconCache_AboutToExtractIcons@0
+_SHELL32_IconCache_AboutToExtractIcons@0:
+PUBLIC _SHELL32_IconCache_DoneExtractingIcons@0
+_SHELL32_IconCache_DoneExtractingIcons@0:
+PUBLIC _SHELL32_IconCache_ExpandEnvAndSearchPath@12
+_SHELL32_IconCache_ExpandEnvAndSearchPath@12:
+PUBLIC _SHELL32_IconCache_RememberRecentlyExtractedIconsW@20
+_SHELL32_IconCache_RememberRecentlyExtractedIconsW@20:
+PUBLIC _SHELL32_IconOverlayManagerInit@0
+_SHELL32_IconOverlayManagerInit@0:
+PUBLIC _SHELL32_IsGetKeyboardLayoutPresent@0
+_SHELL32_IsGetKeyboardLayoutPresent@0:
+PUBLIC _SHELL32_IsSystemUpgradeInProgress@0
+_SHELL32_IsSystemUpgradeInProgress@0:
+PUBLIC _SHELL32_IsValidLinkInfo@4
+_SHELL32_IsValidLinkInfo@4:
+PUBLIC _SHELL32_LegacyEnumSpecialTasksByType@8
+_SHELL32_LegacyEnumSpecialTasksByType@8:
+PUBLIC _SHELL32_LegacyEnumTasks@12
+_SHELL32_LegacyEnumTasks@12:
+PUBLIC _SHELL32_LookupBackIconIndex@12
+_SHELL32_LookupBackIconIndex@12:
+PUBLIC _SHELL32_LookupFrontIconIndex@12
+_SHELL32_LookupFrontIconIndex@12:
+PUBLIC _SHELL32_NormalizeRating@8
+_SHELL32_NormalizeRating@8:
+PUBLIC _SHELL32_NotifyLinkTrackingServiceOfMove@16
+_SHELL32_NotifyLinkTrackingServiceOfMove@16:
+PUBLIC _SHELL32_PifMgr_CloseProperties@8
+_SHELL32_PifMgr_CloseProperties@8:
+PUBLIC _SHELL32_PifMgr_GetProperties@20
+_SHELL32_PifMgr_GetProperties@20:
+PUBLIC _SHELL32_PifMgr_OpenProperties@16
+_SHELL32_PifMgr_OpenProperties@16:
+PUBLIC _SHELL32_PifMgr_SetProperties@20
+_SHELL32_PifMgr_SetProperties@20:
+PUBLIC _SHELL32_Printers_CreateBindInfo@20
+_SHELL32_Printers_CreateBindInfo@20:
+PUBLIC _SHELL32_Printjob_GetPidl@8
+_SHELL32_Printjob_GetPidl@8:
+PUBLIC _SHELL32_PurgeSystemIcon@4
+_SHELL32_PurgeSystemIcon@4:
+PUBLIC _SHELL32_RefreshOverlayImages@0
+_SHELL32_RefreshOverlayImages@0:
+PUBLIC _SHELL32_RegenerateUserEnvironment@8
+_SHELL32_RegenerateUserEnvironment@8:
+PUBLIC _SHELL32_ResolveLinkInfoW@24
+_SHELL32_ResolveLinkInfoW@24:
+PUBLIC _SHELL32_SHAddSparseIcon@12
+_SHELL32_SHAddSparseIcon@12:
+PUBLIC _SHELL32_SHCreateByValueOperationInterrupt@12
+_SHELL32_SHCreateByValueOperationInterrupt@12:
+PUBLIC _SHELL32_SHCreateDefaultContextMenu@12
+_SHELL32_SHCreateDefaultContextMenu@12:
+PUBLIC _SHELL32_SHCreateLocalServer@16
+_SHELL32_SHCreateLocalServer@16:
+PUBLIC _SHELL32_SHCreateShellFolderView@8
+_SHELL32_SHCreateShellFolderView@8:
+PUBLIC _SHELL32_SHDuplicateEncryptionInfoFile@20
+_SHELL32_SHDuplicateEncryptionInfoFile@20:
+PUBLIC _SHELL32_SHEncryptFile@16
+_SHELL32_SHEncryptFile@16:
+PUBLIC _SHELL32_SHFormatDriveAsync@16
+_SHELL32_SHFormatDriveAsync@16:
+PUBLIC _SHELL32_SHGetThreadUndoManager@8
+_SHELL32_SHGetThreadUndoManager@8:
+PUBLIC _SHELL32_SHGetUserNameW@8
+_SHELL32_SHGetUserNameW@8:
+PUBLIC _SHELL32_SHIsVirtualDevice@4
+_SHELL32_SHIsVirtualDevice@4:
+PUBLIC _SHELL32_SHLaunchPropSheet@12
+_SHELL32_SHLaunchPropSheet@12:
+PUBLIC _SHELL32_SHLogILFromFSIL@4
+_SHELL32_SHLogILFromFSIL@4:
+PUBLIC _SHELL32_SHOpenWithDialog@8
+_SHELL32_SHOpenWithDialog@8:
+PUBLIC _SHELL32_SHStartNetConnectionDialogW@12
+_SHELL32_SHStartNetConnectionDialogW@12:
+PUBLIC _SHELL32_SHUICommandFromGUID@12
+_SHELL32_SHUICommandFromGUID@12:
+PUBLIC _SHELL32_SendToMenu_InvokeTargetedCommand@16
+_SHELL32_SendToMenu_InvokeTargetedCommand@16:
+PUBLIC _SHELL32_SendToMenu_VerifyTargetedCommand@16
+_SHELL32_SendToMenu_VerifyTargetedCommand@16:
+PUBLIC _SHELL32_ShowHideIconOnlyOnDesktop@4
+_SHELL32_ShowHideIconOnlyOnDesktop@4:
+PUBLIC _SHELL32_SimpleRatingToFilterCondition@12
+_SHELL32_SimpleRatingToFilterCondition@12:
+PUBLIC _SHELL32_StampIconForFile@12
+_SHELL32_StampIconForFile@12:
+PUBLIC _SHELL32_SuspendUndo@4
+_SHELL32_SuspendUndo@4:
+PUBLIC _SHELL32_TryVirtualDiscImageDriveEject@12
+_SHELL32_TryVirtualDiscImageDriveEject@12:
+PUBLIC _SHELL32_VerifySaferTrust@8
+_SHELL32_VerifySaferTrust@8:
+PUBLIC _SHEmptyRecycleBinA@12
+_SHEmptyRecycleBinA@12:
+PUBLIC _SHEmptyRecycleBinW@12
+_SHEmptyRecycleBinW@12:
+PUBLIC _SHEnumerateUnreadMailAccountsW@16
+_SHEnumerateUnreadMailAccountsW@16:
+PUBLIC _SHEvaluateSystemCommandTemplate@16
+_SHEvaluateSystemCommandTemplate@16:
+PUBLIC _SHExecuteErrorMessageBox@20
+_SHExecuteErrorMessageBox@20:
+PUBLIC _SHFileOperation@4
+_SHFileOperation@4:
+PUBLIC _SHFileOperationA@4
+_SHFileOperationA@4:
+PUBLIC _SHFileOperationW@4
+_SHFileOperationW@4:
+PUBLIC _SHFindFiles@8
+_SHFindFiles@8:
+PUBLIC _SHFind_InitMenuPopup@16
+_SHFind_InitMenuPopup@16:
+PUBLIC _SHFlushSFCache@0
+_SHFlushSFCache@0:
+PUBLIC _SHFormatDrive@16
+_SHFormatDrive@16:
+PUBLIC _SHFree@4
+_SHFree@4:
+PUBLIC _SHFreeNameMappings@4
+_SHFreeNameMappings@4:
+PUBLIC _SHGetAttributesFromDataObject@16
+_SHGetAttributesFromDataObject@16:
+PUBLIC _SHGetDataFromIDListA@20
+_SHGetDataFromIDListA@20:
+PUBLIC _SHGetDataFromIDListW@20
+_SHGetDataFromIDListW@20:
+PUBLIC _SHGetDesktopFolder@4
+_SHGetDesktopFolder@4:
+PUBLIC _SHGetDiskFreeSpaceA@16
+_SHGetDiskFreeSpaceA@16:
+PUBLIC _SHGetDiskFreeSpaceExA@16
+_SHGetDiskFreeSpaceExA@16:
+PUBLIC _SHGetDiskFreeSpaceExW@16
+_SHGetDiskFreeSpaceExW@16:
+PUBLIC _SHGetDriveMedia@8
+_SHGetDriveMedia@8:
+PUBLIC _SHGetFileInfo@20
+_SHGetFileInfo@20:
+PUBLIC _SHGetFileInfoA@20
+_SHGetFileInfoA@20:
+PUBLIC _SHGetFileInfoW@20
+_SHGetFileInfoW@20:
+PUBLIC _SHGetFolderLocation@20
+_SHGetFolderLocation@20:
+PUBLIC _SHGetFolderPathA@20
+_SHGetFolderPathA@20:
+PUBLIC _SHGetFolderPathAndSubDirA@24
+_SHGetFolderPathAndSubDirA@24:
+PUBLIC _SHGetFolderPathAndSubDirW@24
+_SHGetFolderPathAndSubDirW@24:
+PUBLIC _SHGetFolderPathEx@20
+_SHGetFolderPathEx@20:
+PUBLIC _SHGetFolderPathW@20
+_SHGetFolderPathW@20:
+PUBLIC _SHGetIDListFromObject@8
+_SHGetIDListFromObject@8:
+PUBLIC _SHGetIconOverlayIndexA@8
+_SHGetIconOverlayIndexA@8:
+PUBLIC _SHGetIconOverlayIndexW@8
+_SHGetIconOverlayIndexW@8:
+PUBLIC _SHGetImageList@12
+_SHGetImageList@12:
+PUBLIC _SHGetInstanceExplorer@4
+_SHGetInstanceExplorer@4:
+PUBLIC _SHGetItemFromDataObject@16
+_SHGetItemFromDataObject@16:
+PUBLIC _SHGetItemFromObject@12
+_SHGetItemFromObject@12:
+PUBLIC _SHGetKnownFolderIDList@16
+_SHGetKnownFolderIDList@16:
+PUBLIC _SHGetKnownFolderItem@20
+_SHGetKnownFolderItem@20:
+PUBLIC _SHGetKnownFolderPath@16
+_SHGetKnownFolderPath@16:
+PUBLIC _SHGetLocalizedName@16
+_SHGetLocalizedName@16:
+PUBLIC _SHGetMalloc@4
+_SHGetMalloc@4:
+PUBLIC _SHGetNameFromIDList@12
+_SHGetNameFromIDList@12:
+PUBLIC _SHGetNewLinkInfoA@20
+_SHGetNewLinkInfoA@20:
+PUBLIC _SHGetNewLinkInfoW@20
+_SHGetNewLinkInfoW@20:
+PUBLIC _SHGetPathFromIDList@8
+_SHGetPathFromIDList@8:
+PUBLIC _SHGetPathFromIDListA@8
+_SHGetPathFromIDListA@8:
+PUBLIC _SHGetPathFromIDListEx@16
+_SHGetPathFromIDListEx@16:
+PUBLIC _SHGetPathFromIDListW@8
+_SHGetPathFromIDListW@8:
+PUBLIC _SHGetPropertyStoreForWindow@12
+_SHGetPropertyStoreForWindow@12:
+PUBLIC _SHGetPropertyStoreFromIDList@16
+_SHGetPropertyStoreFromIDList@16:
+PUBLIC _SHGetPropertyStoreFromParsingName@20
+_SHGetPropertyStoreFromParsingName@20:
+PUBLIC _SHGetRealIDL@12
+_SHGetRealIDL@12:
+PUBLIC _SHGetSetFolderCustomSettings@12
+_SHGetSetFolderCustomSettings@12:
+PUBLIC _SHGetSetSettings@12
+_SHGetSetSettings@12:
+PUBLIC _SHGetSettings@8
+_SHGetSettings@8:
+PUBLIC _SHGetSpecialFolderLocation@12
+_SHGetSpecialFolderLocation@12:
+PUBLIC _SHGetSpecialFolderPath@16
+_SHGetSpecialFolderPath@16:
+PUBLIC _SHGetSpecialFolderPathA@16
+_SHGetSpecialFolderPathA@16:
+PUBLIC _SHGetSpecialFolderPathW@16
+_SHGetSpecialFolderPathW@16:
+PUBLIC _SHGetStockIconInfo@12
+_SHGetStockIconInfo@12:
+PUBLIC _SHGetTemporaryPropertyForItem@12
+_SHGetTemporaryPropertyForItem@12:
+PUBLIC _SHGetUnreadMailCountW@24
+_SHGetUnreadMailCountW@24:
+PUBLIC _SHHandleUpdateImage@4
+_SHHandleUpdateImage@4:
+PUBLIC _SHILCreateFromPath@12
+_SHILCreateFromPath@12:
+PUBLIC _SHInvokePrinterCommandA@20
+_SHInvokePrinterCommandA@20:
+PUBLIC _SHInvokePrinterCommandW@20
+_SHInvokePrinterCommandW@20:
+PUBLIC _SHIsFileAvailableOffline@8
+_SHIsFileAvailableOffline@8:
+PUBLIC _SHLimitInputEdit@8
+_SHLimitInputEdit@8:
+PUBLIC _SHLoadInProc@4
+_SHLoadInProc@4:
+PUBLIC _SHLoadNonloadedIconOverlayIdentifiers@0
+_SHLoadNonloadedIconOverlayIdentifiers@0:
+PUBLIC _SHMapPIDLToSystemImageListIndex@12
+_SHMapPIDLToSystemImageListIndex@12:
+PUBLIC _SHMultiFileProperties@8
+_SHMultiFileProperties@8:
+PUBLIC _SHObjectProperties@16
+_SHObjectProperties@16:
+PUBLIC _SHOpenFolderAndSelectItems@16
+_SHOpenFolderAndSelectItems@16:
+PUBLIC _SHOpenOrGetFolderView@16
+_SHOpenOrGetFolderView@16:
+PUBLIC _SHOpenPropSheetW@28
+_SHOpenPropSheetW@28:
+PUBLIC _SHOpenWithDialog@8
+_SHOpenWithDialog@8:
+PUBLIC _SHParseDisplayName@20
+_SHParseDisplayName@20:
+PUBLIC _SHPathPrepareForWriteA@16
+_SHPathPrepareForWriteA@16:
+PUBLIC _SHPathPrepareForWriteW@16
+_SHPathPrepareForWriteW@16:
+PUBLIC _SHPropStgCreate@32
+_SHPropStgCreate@32:
+PUBLIC _SHPropStgReadMultiple@20
+_SHPropStgReadMultiple@20:
+PUBLIC _SHPropStgWriteMultiple@24
+_SHPropStgWriteMultiple@24:
+PUBLIC _SHQueryRecycleBinA@8
+_SHQueryRecycleBinA@8:
+PUBLIC _SHQueryRecycleBinW@8
+_SHQueryRecycleBinW@8:
+PUBLIC _SHQueryUserNotificationState@4
+_SHQueryUserNotificationState@4:
+PUBLIC _SHRemoveLocalizedName@4
+_SHRemoveLocalizedName@4:
+PUBLIC _SHReplaceFromPropSheetExtArray@16
+_SHReplaceFromPropSheetExtArray@16:
+PUBLIC _SHResolveLibrary@4
+_SHResolveLibrary@4:
+PUBLIC _SHRestricted@4
+_SHRestricted@4:
+PUBLIC _SHSetDefaultProperties@16
+_SHSetDefaultProperties@16:
+PUBLIC _SHSetFolderPathA@16
+_SHSetFolderPathA@16:
+PUBLIC _SHSetFolderPathW@16
+_SHSetFolderPathW@16:
+PUBLIC _SHSetInstanceExplorer@4
+_SHSetInstanceExplorer@4:
+PUBLIC _SHSetKnownFolderPath@16
+_SHSetKnownFolderPath@16:
+PUBLIC _SHSetLocalizedName@12
+_SHSetLocalizedName@12:
+PUBLIC _SHSetTemporaryPropertyForItem@12
+_SHSetTemporaryPropertyForItem@12:
+PUBLIC _SHSetUnreadMailCountW@12
+_SHSetUnreadMailCountW@12:
+PUBLIC _SHShellFolderView_Message@12
+_SHShellFolderView_Message@12:
+PUBLIC _SHShowManageLibraryUI@20
+_SHShowManageLibraryUI@20:
+PUBLIC _SHSimpleIDListFromPath@4
+_SHSimpleIDListFromPath@4:
+PUBLIC _SHStartNetConnectionDialogW@12
+_SHStartNetConnectionDialogW@12:
+PUBLIC _SHTestTokenMembership@8
+_SHTestTokenMembership@8:
+PUBLIC _SHUpdateImageA@16
+_SHUpdateImageA@16:
+PUBLIC _SHUpdateImageW@16
+_SHUpdateImageW@16:
+PUBLIC _SHValidateUNC@12
+_SHValidateUNC@12:
+PUBLIC _SetCurrentProcessExplicitAppUserModelID@4
+_SetCurrentProcessExplicitAppUserModelID@4:
+PUBLIC _ShellAboutA@16
+_ShellAboutA@16:
+PUBLIC _ShellAboutW@16
+_ShellAboutW@16:
+PUBLIC _ShellExecuteA@24
+_ShellExecuteA@24:
+PUBLIC _ShellExecuteEx@4
+_ShellExecuteEx@4:
+PUBLIC _ShellExecuteExA@4
+_ShellExecuteExA@4:
+PUBLIC _ShellExecuteExW@4
+_ShellExecuteExW@4:
+PUBLIC _ShellExecuteW@24
+_ShellExecuteW@24:
+PUBLIC _ShellHookProc@12
+_ShellHookProc@12:
+PUBLIC _Shell_GetCachedImageIndex@12
+_Shell_GetCachedImageIndex@12:
+PUBLIC _Shell_GetCachedImageIndexA@12
+_Shell_GetCachedImageIndexA@12:
+PUBLIC _Shell_GetCachedImageIndexW@12
+_Shell_GetCachedImageIndexW@12:
+PUBLIC _Shell_GetImageLists@8
+_Shell_GetImageLists@8:
+PUBLIC _Shell_MergeMenus@24
+_Shell_MergeMenus@24:
+PUBLIC _Shell_NotifyIcon@8
+_Shell_NotifyIcon@8:
+PUBLIC _Shell_NotifyIconA@8
+_Shell_NotifyIconA@8:
+PUBLIC _Shell_NotifyIconGetRect@8
+_Shell_NotifyIconGetRect@8:
+PUBLIC _Shell_NotifyIconW@8
+_Shell_NotifyIconW@8:
+PUBLIC _SignalFileOpen@4
+_SignalFileOpen@4:
+PUBLIC _StateRepoNewMenuCache_EnsureCacheAsync@0
+_StateRepoNewMenuCache_EnsureCacheAsync@0:
+PUBLIC _StateRepoNewMenuCache_RebuildCacheAsync@0
+_StateRepoNewMenuCache_RebuildCacheAsync@0:
+PUBLIC _StgMakeUniqueName@20
+_StgMakeUniqueName@20:
+PUBLIC _UsersLibrariesFolderUI_CreateInstance@16
+_UsersLibrariesFolderUI_CreateInstance@16:
+PUBLIC _WOWShellExecute@28
+_WOWShellExecute@28:
+PUBLIC _Win32DeleteFile@4
+_Win32DeleteFile@4:
+PUBLIC _WriteCabinetState@4
+_WriteCabinetState@4:
+END

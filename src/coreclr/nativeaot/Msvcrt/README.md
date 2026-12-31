@@ -1,4 +1,6 @@
-Dumped from the 10.0.19041.0 Windows Kit.
+Dumped from the 10.0.19041.0 Windows Kit. The x86 directory was dumped from the 10.0.26100.0
+Windows Kit (`ucrt/x86/ucrt.lib`); x86 needs its own `math` and `runtime` lists. All CRT functions
+are cdecl, so the x86 import names come out right from the .def files alone.
 
 Generated with:
 

@@ -1,0 +1,190 @@
+.386
+.model flat
+.code
+PUBLIC _AcceptSecurityContext@36
+_AcceptSecurityContext@36:
+PUBLIC _AcquireCredentialsHandleA@36
+_AcquireCredentialsHandleA@36:
+PUBLIC _AcquireCredentialsHandleW@36
+_AcquireCredentialsHandleW@36:
+PUBLIC _AddCredentialsA@32
+_AddCredentialsA@32:
+PUBLIC _AddCredentialsW@32
+_AddCredentialsW@32:
+PUBLIC _AddSecurityPackageA@8
+_AddSecurityPackageA@8:
+PUBLIC _AddSecurityPackageW@8
+_AddSecurityPackageW@8:
+PUBLIC _ApplyControlToken@8
+_ApplyControlToken@8:
+PUBLIC _ChangeAccountPasswordA@32
+_ChangeAccountPasswordA@32:
+PUBLIC _ChangeAccountPasswordW@32
+_ChangeAccountPasswordW@32:
+PUBLIC _CompleteAuthToken@8
+_CompleteAuthToken@8:
+PUBLIC _DecryptMessage@16
+_DecryptMessage@16:
+PUBLIC _DeleteSecurityContext@4
+_DeleteSecurityContext@4:
+PUBLIC _DeleteSecurityPackageA@4
+_DeleteSecurityPackageA@4:
+PUBLIC _DeleteSecurityPackageW@4
+_DeleteSecurityPackageW@4:
+PUBLIC _EncryptMessage@16
+_EncryptMessage@16:
+PUBLIC _EnumerateSecurityPackagesA@8
+_EnumerateSecurityPackagesA@8:
+PUBLIC _EnumerateSecurityPackagesW@8
+_EnumerateSecurityPackagesW@8:
+PUBLIC _ExportSecurityContext@16
+_ExportSecurityContext@16:
+PUBLIC _FreeContextBuffer@4
+_FreeContextBuffer@4:
+PUBLIC _FreeCredentialsHandle@4
+_FreeCredentialsHandle@4:
+PUBLIC _GetComputerObjectNameA@12
+_GetComputerObjectNameA@12:
+PUBLIC _GetComputerObjectNameW@12
+_GetComputerObjectNameW@12:
+PUBLIC _GetSecurityUserInfo@12
+_GetSecurityUserInfo@12:
+PUBLIC _GetUserNameExA@12
+_GetUserNameExA@12:
+PUBLIC _GetUserNameExW@12
+_GetUserNameExW@12:
+PUBLIC _ImpersonateSecurityContext@4
+_ImpersonateSecurityContext@4:
+PUBLIC _ImportSecurityContextA@16
+_ImportSecurityContextA@16:
+PUBLIC _ImportSecurityContextW@16
+_ImportSecurityContextW@16:
+PUBLIC _InitSecurityInterfaceA@0
+_InitSecurityInterfaceA@0:
+PUBLIC _InitSecurityInterfaceW@0
+_InitSecurityInterfaceW@0:
+PUBLIC _InitializeSecurityContextA@48
+_InitializeSecurityContextA@48:
+PUBLIC _InitializeSecurityContextW@48
+_InitializeSecurityContextW@48:
+PUBLIC _LsaCallAuthenticationPackage@28
+_LsaCallAuthenticationPackage@28:
+PUBLIC _LsaConnectUntrusted@4
+_LsaConnectUntrusted@4:
+PUBLIC _LsaDeregisterLogonProcess@4
+_LsaDeregisterLogonProcess@4:
+PUBLIC _LsaEnumerateLogonSessions@8
+_LsaEnumerateLogonSessions@8:
+PUBLIC _LsaFreeReturnBuffer@4
+_LsaFreeReturnBuffer@4:
+PUBLIC _LsaGetLogonSessionData@8
+_LsaGetLogonSessionData@8:
+PUBLIC _LsaLogonUser@56
+_LsaLogonUser@56:
+PUBLIC _LsaLookupAuthenticationPackage@12
+_LsaLookupAuthenticationPackage@12:
+PUBLIC _LsaRegisterLogonProcess@12
+_LsaRegisterLogonProcess@12:
+PUBLIC _LsaRegisterPolicyChangeNotification@8
+_LsaRegisterPolicyChangeNotification@8:
+PUBLIC _LsaUnregisterPolicyChangeNotification@8
+_LsaUnregisterPolicyChangeNotification@8:
+PUBLIC _MakeSignature@16
+_MakeSignature@16:
+PUBLIC _QueryContextAttributesA@12
+_QueryContextAttributesA@12:
+PUBLIC _QueryContextAttributesW@12
+_QueryContextAttributesW@12:
+PUBLIC _QueryCredentialsAttributesA@12
+_QueryCredentialsAttributesA@12:
+PUBLIC _QueryCredentialsAttributesW@12
+_QueryCredentialsAttributesW@12:
+PUBLIC _QuerySecurityContextToken@8
+_QuerySecurityContextToken@8:
+PUBLIC _QuerySecurityPackageInfoA@8
+_QuerySecurityPackageInfoA@8:
+PUBLIC _QuerySecurityPackageInfoW@8
+_QuerySecurityPackageInfoW@8:
+PUBLIC _RevertSecurityContext@4
+_RevertSecurityContext@4:
+PUBLIC _SaslAcceptSecurityContext@36
+_SaslAcceptSecurityContext@36:
+PUBLIC _SaslEnumerateProfilesA@8
+_SaslEnumerateProfilesA@8:
+PUBLIC _SaslEnumerateProfilesW@8
+_SaslEnumerateProfilesW@8:
+PUBLIC _SaslGetContextOption@20
+_SaslGetContextOption@20:
+PUBLIC _SaslGetProfilePackageA@8
+_SaslGetProfilePackageA@8:
+PUBLIC _SaslGetProfilePackageW@8
+_SaslGetProfilePackageW@8:
+PUBLIC _SaslIdentifyPackageA@8
+_SaslIdentifyPackageA@8:
+PUBLIC _SaslIdentifyPackageW@8
+_SaslIdentifyPackageW@8:
+PUBLIC _SaslInitializeSecurityContextA@48
+_SaslInitializeSecurityContextA@48:
+PUBLIC _SaslInitializeSecurityContextW@48
+_SaslInitializeSecurityContextW@48:
+PUBLIC _SaslSetContextOption@16
+_SaslSetContextOption@16:
+PUBLIC _SealMessage@16
+_SealMessage@16:
+PUBLIC _SeciAllocateAndSetCallFlags@8
+_SeciAllocateAndSetCallFlags@8:
+PUBLIC _SeciAllocateAndSetIPAddress@12
+_SeciAllocateAndSetIPAddress@12:
+PUBLIC _SeciFreeCallContext@0
+_SeciFreeCallContext@0:
+PUBLIC _SetContextAttributesA@16
+_SetContextAttributesA@16:
+PUBLIC _SetContextAttributesW@16
+_SetContextAttributesW@16:
+PUBLIC _SetCredentialsAttributesA@16
+_SetCredentialsAttributesA@16:
+PUBLIC _SetCredentialsAttributesW@16
+_SetCredentialsAttributesW@16:
+PUBLIC _SspiCompareAuthIdentities@16
+_SspiCompareAuthIdentities@16:
+PUBLIC _SspiCopyAuthIdentity@8
+_SspiCopyAuthIdentity@8:
+PUBLIC _SspiDecryptAuthIdentity@4
+_SspiDecryptAuthIdentity@4:
+PUBLIC _SspiEncodeAuthIdentityAsStrings@16
+_SspiEncodeAuthIdentityAsStrings@16:
+PUBLIC _SspiEncodeStringsAsAuthIdentity@16
+_SspiEncodeStringsAsAuthIdentity@16:
+PUBLIC _SspiEncryptAuthIdentity@4
+_SspiEncryptAuthIdentity@4:
+PUBLIC _SspiExcludePackage@12
+_SspiExcludePackage@12:
+PUBLIC _SspiFreeAuthIdentity@4
+_SspiFreeAuthIdentity@4:
+PUBLIC _SspiGetTargetHostName@8
+_SspiGetTargetHostName@8:
+PUBLIC _SspiIsAuthIdentityEncrypted@4
+_SspiIsAuthIdentityEncrypted@4:
+PUBLIC _SspiLocalFree@4
+_SspiLocalFree@4:
+PUBLIC _SspiMarshalAuthIdentity@12
+_SspiMarshalAuthIdentity@12:
+PUBLIC _SspiPrepareForCredRead@16
+_SspiPrepareForCredRead@16:
+PUBLIC _SspiPrepareForCredWrite@28
+_SspiPrepareForCredWrite@28:
+PUBLIC _SspiUnmarshalAuthIdentity@12
+_SspiUnmarshalAuthIdentity@12:
+PUBLIC _SspiValidateAuthIdentity@4
+_SspiValidateAuthIdentity@4:
+PUBLIC _SspiZeroAuthIdentity@4
+_SspiZeroAuthIdentity@4:
+PUBLIC _TranslateNameA@20
+_TranslateNameA@20:
+PUBLIC _TranslateNameW@20
+_TranslateNameW@20:
+PUBLIC _UnsealMessage@16
+_UnsealMessage@16:
+PUBLIC _VerifySignature@16
+_VerifySignature@16:
+END

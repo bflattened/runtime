@@ -44,6 +44,10 @@ endif()
 add_library(aotminipal STATIC ${SOURCES})
 set_target_properties(aotminipal PROPERTIES INTERPROCEDURAL_OPTIMIZATION OFF)
 set_target_properties(aotminipal PROPERTIES CLR_CONTROL_FLOW_GUARD OFF)
+# bflat: match the NativeAOT runtime, which doesn't use stack cookies (/sdl enables them).
+if (MSVC)
+    target_compile_options(aotminipal PRIVATE $<$<COMPILE_LANGUAGE:C,CXX>:/GS->)
+endif()
 
 if (WIN32)
     target_link_libraries(aotminipal PUBLIC bcrypt)

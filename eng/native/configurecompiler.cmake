@@ -1083,6 +1083,12 @@ if (MSVC)
     add_definitions(-DDISABLE_CONTRACTS)
   endif (CLR_CMAKE_TARGET_ARCH_ARM OR CLR_CMAKE_TARGET_ARCH_ARM64)
 
+  # bflat: newer MSVC outlines ARM64 atomics into helpers that only exist in the MSVC CRT,
+  # which bflat doesn't link. Keep the atomics inline.
+  if (CLR_CMAKE_HOST_ARCH_ARM64 AND CMAKE_C_COMPILER_VERSION VERSION_GREATER_EQUAL 19.44)
+    add_compile_options($<$<COMPILE_LANGUAGE:C,CXX>:/forceInterlockedFunctions->)
+  endif()
+
   # Don't display the output header when building RC files.
   set(CMAKE_RC_FLAGS "${CMAKE_RC_FLAGS} /nologo")
   # Don't display the output header when building asm files.

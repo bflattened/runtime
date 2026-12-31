@@ -1,0 +1,198 @@
+LIBRARY WS2_32.dll
+EXPORTS
+        FreeAddrInfoEx
+        FreeAddrInfoExW
+        FreeAddrInfoW
+        GetAddrInfoExA
+        GetAddrInfoExCancel
+        GetAddrInfoExOverlappedResult
+        GetAddrInfoExW
+        GetAddrInfoW
+        GetHostNameW
+        GetNameInfoW
+        InetNtopW
+        InetPtonW
+        ProcessSocketNotifications
+        SetAddrInfoExA
+        SetAddrInfoExW
+        WEP @500 NONAME
+        WPUCompleteOverlappedRequest
+        WPUGetProviderPathEx
+        WSAAccept
+        WSAAddressToStringA
+        WSAAddressToStringW
+        WSAAdvertiseProvider
+        WSAAsyncGetHostByAddr @102 NONAME
+        WSAAsyncGetHostByName @103 NONAME
+        WSAAsyncGetProtoByName @105 NONAME
+        WSAAsyncGetProtoByNumber @104 NONAME
+        WSAAsyncGetServByName @107 NONAME
+        WSAAsyncGetServByPort @106 NONAME
+        WSAAsyncSelect @101 NONAME
+        WSACancelAsyncRequest @108 NONAME
+        WSACancelBlockingCall @113 NONAME
+        WSACleanup @116 NONAME
+        WSACloseEvent
+        WSAConnect
+        WSAConnectByList
+        WSAConnectByNameA
+        WSAConnectByNameW
+        WSACreateEvent
+        WSADuplicateSocketA
+        WSADuplicateSocketW
+        WSAEnumNameSpaceProvidersA
+        WSAEnumNameSpaceProvidersExA
+        WSAEnumNameSpaceProvidersExW
+        WSAEnumNameSpaceProvidersW
+        WSAEnumNetworkEvents
+        WSAEnumProtocolsA
+        WSAEnumProtocolsW
+        WSAEventSelect
+        WSAGetLastError @111 NONAME
+        WSAGetOverlappedResult
+        WSAGetQOSByName
+        WSAGetServiceClassInfoA
+        WSAGetServiceClassInfoW
+        WSAGetServiceClassNameByClassIdA
+        WSAGetServiceClassNameByClassIdW
+        WSAHtonl
+        WSAHtons
+        WSAInstallServiceClassA
+        WSAInstallServiceClassW
+        WSAIoctl
+        WSAIsBlocking @114 NONAME
+        WSAJoinLeaf
+        WSALookupServiceBeginA
+        WSALookupServiceBeginW
+        WSALookupServiceEnd
+        WSALookupServiceNextA
+        WSALookupServiceNextW
+        WSANSPIoctl
+        WSANtohl
+        WSANtohs
+        WSAPoll
+        WSAProviderCompleteAsyncCall
+        WSAProviderConfigChange
+        WSARecv
+        WSARecvDisconnect
+        WSARecvFrom
+        WSARemoveServiceClass
+        WSAResetEvent
+        WSASend
+        WSASendDisconnect
+        WSASendMsg
+        WSASendTo
+        WSASetBlockingHook @109 NONAME
+        WSASetEvent
+        WSASetLastError @112 NONAME
+        WSASetServiceA
+        WSASetServiceW
+        WSASocketA
+        WSASocketW
+        WSAStartup @115 NONAME
+        WSAStringToAddressA
+        WSAStringToAddressW
+        WSAUnadvertiseProvider
+        WSAUnhookBlockingHook @110 NONAME
+        WSAWaitForMultipleEvents
+        WSApSetPostRoutine
+        WSCDeinstallProvider
+        WSCDeinstallProvider32
+        WSCDeinstallProviderEx
+        WSCEnableNSProvider
+        WSCEnableNSProvider32
+        WSCEnumNameSpaceProviders32
+        WSCEnumNameSpaceProvidersEx32
+        WSCEnumProtocols
+        WSCEnumProtocols32
+        WSCEnumProtocolsEx
+        WSCGetApplicationCategory
+        WSCGetApplicationCategoryEx
+        WSCGetProviderInfo
+        WSCGetProviderInfo32
+        WSCGetProviderPath
+        WSCGetProviderPath32
+        WSCInstallNameSpace
+        WSCInstallNameSpace32
+        WSCInstallNameSpaceEx
+        WSCInstallNameSpaceEx2
+        WSCInstallNameSpaceEx32
+        WSCInstallProvider
+        WSCInstallProvider64_32
+        WSCInstallProviderAndChains64_32
+        WSCInstallProviderEx
+        WSCSetApplicationCategory
+        WSCSetApplicationCategoryEx
+        WSCSetProviderInfo
+        WSCSetProviderInfo32
+        WSCUnInstallNameSpace
+        WSCUnInstallNameSpace32
+        WSCUnInstallNameSpaceEx2
+        WSCUpdateProvider
+        WSCUpdateProvider32
+        WSCUpdateProviderEx
+        WSCWriteNameSpaceOrder
+        WSCWriteNameSpaceOrder32
+        WSCWriteProviderOrder
+        WSCWriteProviderOrder32
+        WSCWriteProviderOrderEx
+        WahCloseApcHelper
+        WahCloseHandleHelper
+        WahCloseNotificationHandleHelper
+        WahCloseSocketHandle
+        WahCloseThread
+        WahCompleteRequest
+        WahCreateHandleContextTable
+        WahCreateNotificationHandle
+        WahCreateSocketHandle
+        WahDestroyHandleContextTable
+        WahDisableNonIFSHandleSupport
+        WahEnableNonIFSHandleSupport
+        WahEnumerateHandleContexts
+        WahInsertHandleContext
+        WahNotifyAllProcesses
+        WahOpenApcHelper
+        WahOpenCurrentThread
+        WahOpenHandleHelper
+        WahOpenNotificationHandleHelper
+        WahQueueUserApc
+        WahReferenceContextByHandle
+        WahRemoveHandleContext
+        WahWaitForNotification
+        WahWriteLSPEvent
+        __WSAFDIsSet @151 NONAME
+        accept @1 NONAME
+        bind @2 NONAME
+        closesocket @3 NONAME
+        connect @4 NONAME
+        freeaddrinfo
+        getaddrinfo
+        gethostbyaddr @51 NONAME
+        gethostbyname @52 NONAME
+        gethostname @57 NONAME
+        getnameinfo
+        getpeername @5 NONAME
+        getprotobyname @53 NONAME
+        getprotobynumber @54 NONAME
+        getservbyname @55 NONAME
+        getservbyport @56 NONAME
+        getsockname @6 NONAME
+        getsockopt @7 NONAME
+        htonl @8 NONAME
+        htons @9 NONAME
+        inet_addr @11 NONAME
+        inet_ntoa @12 NONAME
+        inet_ntop
+        inet_pton
+        ioctlsocket @10 NONAME
+        listen @13 NONAME
+        ntohl @14 NONAME
+        ntohs @15 NONAME
+        recv @16 NONAME
+        recvfrom @17 NONAME
+        select @18 NONAME
+        send @19 NONAME
+        sendto @20 NONAME
+        setsockopt @21 NONAME
+        shutdown @22 NONAME
+        socket @23 NONAME
